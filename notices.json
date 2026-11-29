@@ -1,24 +1,7 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-11-28T23:12:38.672573+00:00",
+  "exportedAt": "2026-11-29T23:36:02.162872+00:00",
   "entries": [
-    {
-      "id": "SH-281608",
-      "title": "자립준비청년 2024년 하반기 청년 매입임대주택 우선공급 입주자모집 공고(2024. 11. 29.)",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [
-        "청년"
-      ],
-      "start": "2024-11-29",
-      "end": "2024-11-29",
-      "eventKind": "publication",
-      "dateSource": "서울주거포털 공고게시일",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=281608",
-      "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
-      "isSample": false
-    },
     {
       "id": "SH-282650",
       "title": "2024년 2차 청년 매입임대주택 입주자모집공고(2024.12.26.)",
@@ -2073,42 +2056,6 @@
       "dateSource": "청약홈 API 접수기간",
       "detailUrl": "https://광명시티프라디움.com",
       "memo": "청약홈 API · APT · 모집공고일 2026-09-18. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "id": "LH-a48334acbbb8ebe68f",
-      "title": "수원당수 A-3블록 신혼희망타운(공공분양) 잔여세대 추가입주자 모집공고(입주 후 해약세대)",
-      "agency": "LH",
-      "region": "경기",
-      "type": "공공분양",
-      "targets": [
-        "신혼부부",
-        "일반공급"
-      ],
-      "start": "2026-09-29",
-      "end": "2026-09-29",
-      "eventKind": "publication",
-      "dateSource": "LH announcement date",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061181&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
-      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 공공분양(신혼희망)",
-      "isSample": false
-    },
-    {
-      "id": "LH-622bfea5fe090434ff",
-      "title": "의왕청계2 A1블록 신혼희망타운 행복주택 입주자 모집공고",
-      "agency": "LH",
-      "region": "경기",
-      "type": "공공임대",
-      "targets": [
-        "신혼부부",
-        "일반공급"
-      ],
-      "start": "2026-09-29",
-      "end": "2026-09-29",
-      "eventKind": "publication",
-      "dateSource": "LH announcement date",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020803&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
-      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 행복주택(신혼희망)",
       "isSample": false
     },
     {
