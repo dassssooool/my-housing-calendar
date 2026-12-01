@@ -4,6 +4,7 @@ Never store the API key in the repository.
 """
 import datetime as dt
 import hashlib
+from html import unescape
 import json
 import os
 import re
@@ -140,6 +141,26 @@ def extract_application_period(row):
     return None, ""
 
 
+def supply_application_period(html):
+    periods = set()
+    sections = re.finditer(
+        r"<h[2-6]\b[^>]*>(.*?)</h[2-6]\s*>(.*?)(?=<h[2-6]\b|\Z)",
+        html, re.DOTALL | re.IGNORECASE,
+    )
+    for section in sections:
+        heading = re.sub(r"<[^>]+>", "", section[1]).strip()
+        if not heading.startswith("공급일정"):
+            continue
+        for item in re.findall(r"<li\b[^>]*>(.*?)</li\s*>", section[2], re.DOTALL | re.IGNORECASE):
+            label = unescape(re.sub(r"<[^>]+>", "", item)).strip()
+            match = re.match(r"접수\s*기간\s*[:：]\s*(\d{4}[.\-/]\d{2}[.\-/]\d{2})\s*[~∼～]\s*(\d{4}[.\-/]\d{2}[.\-/]\d{2})", label)
+            if match:
+                start, end = map(normalize_date, match.groups())
+                if start and end and start <= end:
+                    periods.add((start, end))
+    return next(iter(periods)) if len(periods) == 1 else None
+
+
 def detail_application_period(link):
     """Read only LH's explicit application-period variables."""
     parsed = urllib.parse.urlsplit(link)
@@ -156,6 +177,9 @@ def detail_application_period(link):
                 print("WARNING: LH detail dates unavailable:", parsed.query)
                 return None, ""
             time.sleep(2)
+    period = supply_application_period(html)
+    if period:
+        return period, "LH 공식 공급일정 접수기간"
     start_match = re.search(r"var\s+sbscAcpStDt\s*=\s*['\"]([0-9.\-/]+)['\"]", html)
     end_match = re.search(r"var\s+sbscAcpClsgDt\s*=\s*['\"]([0-9.\-/]+)['\"]", html)
     start = normalize_date(start_match.group(1)) if start_match else ""
