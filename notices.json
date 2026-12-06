@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-05T23:41:04.875397+00:00",
+  "exportedAt": "2026-12-06T23:49:08.442589+00:00",
   "entries": [
     {
       "id": "SH-282650",
@@ -1111,57 +1111,6 @@
       "isSample": false
     },
     {
-      "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950079-2026950079",
-      "title": "동탄2신도시 동탄역 디에트르 퍼스티지",
-      "agency": "청약홈",
-      "region": "경기",
-      "type": "민간임대",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-01",
-      "end": "2026-09-02",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "http://www.detre-dt.co.kr",
-      "memo": "청약홈 API · 오피스텔·도시형·민간임대 · 모집공고일 2026-08-27. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "id": "APPLYHOME-잔여세대-2026910224-2026910224",
-      "title": "장위 푸르지오 마크원(2차)",
-      "agency": "청약홈",
-      "region": "서울",
-      "type": "민간분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-01",
-      "end": "2026-09-01",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://www.prugio.com/hb/2026/markone/",
-      "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-08-27. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "id": "APPLYHOME-잔여세대-2026910221-2026910221",
-      "title": "대방역 여의도 더로드캐슬(5차)",
-      "agency": "청약홈",
-      "region": "서울",
-      "type": "민간분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-01",
-      "end": "2026-09-07",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://www.여의도더로드캐슬.kr",
-      "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-08-27. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
       "id": "APPLYHOME-잔여세대-2026930030-2026930030",
       "title": "제일풍경채 검단Ⅳ",
       "agency": "청약홈",
@@ -1193,23 +1142,6 @@
       "dateSource": "청약홈 API 접수기간",
       "detailUrl": "https://uws.skview.co.kr",
       "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-08-28. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "id": "APPLYHOME-잔여세대-2026910226-2026910226",
-      "title": "에스아이팰리스 강동 센텀Ⅱ(4차)",
-      "agency": "청약홈",
-      "region": "서울",
-      "type": "민간분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-03",
-      "end": "2026-09-04",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://www.에스아이팰리스.net",
-      "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-08-27. 대상별 공급자격은 반드시 원문 확인.",
       "isSample": false
     },
     {
@@ -1345,23 +1277,6 @@
       "dateSource": "청약홈 API 접수기간",
       "detailUrl": "https://더샵여주역더퍼스트.kr",
       "memo": "청약홈 API · APT · 모집공고일 2026-09-03. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "id": "APPLYHOME-APT-2026000416-2026000416",
-      "title": "양주회천지구 A-26블록 공공분양주택",
-      "agency": "청약홈",
-      "region": "경기",
-      "type": "민간분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-14",
-      "end": "2026-09-17",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://apply.lh.or.kr",
-      "memo": "청약홈 API · APT · 모집공고일 2026-08-27. 대상별 공급자격은 반드시 원문 확인.",
       "isSample": false
     },
     {
@@ -4947,6 +4862,23 @@
       "isSample": false
     },
     {
+      "id": "LH-3d73d3a24569d0f641",
+      "title": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
+      "agency": "LH",
+      "region": "서울",
+      "type": "공공임대",
+      "targets": [
+        "청년"
+      ],
+      "start": "2026-12-14",
+      "end": "2026-12-16",
+      "eventKind": "application",
+      "dateSource": "LH official detail application period",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "memo": "청약 접수기간 2026-12-14~2026-12-16 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
       "id": "LH-76c11d7e78bcb8fa54",
       "title": "[서울지역본부] 26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
       "agency": "LH",
@@ -4977,23 +4909,6 @@
       "eventKind": "application",
       "dateSource": "LH official detail application period",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021156&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "memo": "청약 접수기간 2026-12-14~2026-12-16 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
-      "isSample": false
-    },
-    {
-      "id": "LH-3d73d3a24569d0f641",
-      "title": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
-      "agency": "LH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [
-        "청년"
-      ],
-      "start": "2026-12-14",
-      "end": "2026-12-16",
-      "eventKind": "application",
-      "dateSource": "LH official detail application period",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "memo": "청약 접수기간 2026-12-14~2026-12-16 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
       "isSample": false
     },
@@ -5064,6 +4979,21 @@
       "isSample": false
     },
     {
+      "id": "LH-0592dc79af26c256b7",
+      "title": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
+      "agency": "LH",
+      "region": "서울",
+      "type": "공공임대",
+      "targets": [],
+      "start": "2026-12-21",
+      "end": "2026-12-23",
+      "eventKind": "application",
+      "dateSource": "LH official detail application period",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "memo": "청약 접수기간 2026-12-21~2026-12-23 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
       "id": "LH-8caa1a6655decf8739",
       "title": "[서울지역본부] 일반 매입임대주택 예비입주자 모집공고",
       "agency": "LH",
@@ -5077,21 +5007,6 @@
       "eventKind": "application",
       "dateSource": "LH official detail application period",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "memo": "청약 접수기간 2026-12-21~2026-12-23 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
-      "isSample": false
-    },
-    {
-      "id": "LH-0592dc79af26c256b7",
-      "title": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
-      "agency": "LH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [],
-      "start": "2026-12-21",
-      "end": "2026-12-23",
-      "eventKind": "application",
-      "dateSource": "LH official detail application period",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "memo": "청약 접수기간 2026-12-21~2026-12-23 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
       "isSample": false
     }
