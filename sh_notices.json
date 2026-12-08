@@ -78,40 +78,6 @@
       "isSample": false
     },
     {
-      "id": "SH-313227",
-      "title": "2026년 하반기 금천구 홀몸어르신(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [],
-      "start": "2026-11-24",
-      "end": "2026-12-07",
-      "eventKind": "application",
-      "dateSource": "서울주거포털 SH 상세 접수기간",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313227",
-      "memo": "세부유형: 수요자맞춤형. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-11-24~2026-12-07.",
-      "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=6&cp=1&supplyType=publicLease"
-    },
-    {
-      "id": "SH-313225",
-      "title": "2026년 하반기 금천구 신혼부부(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [
-        "신혼부부"
-      ],
-      "start": "2026-11-24",
-      "end": "2026-12-07",
-      "eventKind": "application",
-      "dateSource": "서울주거포털 SH 상세 접수기간",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313225",
-      "memo": "세부유형: 수요자맞춤형. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-11-24~2026-12-07.",
-      "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=7&cp=1&supplyType=publicLease"
-    },
-    {
       "id": "SH-312339",
       "title": "2026년 3차 희망하우징(공공기숙사) 잔여세대 입주자 모집공고(2026. 10. 28.)",
       "agency": "SH",
