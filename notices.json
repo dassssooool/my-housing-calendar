@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-08T05:57:26.431688+00:00",
+  "exportedAt": "2026-12-09T03:09:20.411634+00:00",
   "entries": [
     {
       "id": "SH-282650",
@@ -4742,6 +4742,40 @@
       "dateSource": "청약홈 API 접수기간",
       "detailUrl": "https://의왕역한신더휴.kr",
       "memo": "청약홈 API · APT · 모집공고일 2026-12-02. 대상별 공급자격은 반드시 원문 확인.",
+      "isSample": false
+    },
+    {
+      "id": "APPLYHOME-잔여세대-2026910321-2026910321",
+      "title": "청라 아크원 푸르지오",
+      "agency": "청약홈",
+      "region": "인천",
+      "type": "민간분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "eventKind": "application",
+      "dateSource": "청약홈 API 접수기간",
+      "detailUrl": "https://www.arkone-prugio.com",
+      "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-12-08. 대상별 공급자격은 반드시 원문 확인.",
+      "isSample": false
+    },
+    {
+      "id": "APPLYHOME-잔여세대-2026910320-2026910320",
+      "title": "평택 고덕 우미 린 더 프리미어",
+      "agency": "청약홈",
+      "region": "경기",
+      "type": "민간분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "eventKind": "application",
+      "dateSource": "청약홈 API 접수기간",
+      "detailUrl": "https://pg2.lynn.co.kr/",
+      "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-12-08. 대상별 공급자격은 반드시 원문 확인.",
       "isSample": false
     },
     {
