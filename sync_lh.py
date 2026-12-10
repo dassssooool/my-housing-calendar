@@ -19,7 +19,7 @@ KEY = os.environ.get("LH_API_KEY", "").strip()
 if not KEY:
     raise SystemExit("LH_API_KEY GitHub Actions secret is missing")
 TODAY = dt.date.today()
-START = TODAY - dt.timedelta(days=120)
+START = TODAY - dt.timedelta(days=365)
 END = TODAY + dt.timedelta(days=60)
 
 def normalize_date(value):
@@ -197,8 +197,10 @@ def make_notice(row):
         region = "서울"
     elif "경기" in area or area == "41":
         region = "경기"
+    elif "인천" in area or area == "28":
+        region = "인천"
     elif area in ("전국", "전체", ""):
-        region = "서울" if "서울" in title else "경기" if "경기" in title else None
+        region = "서울" if "서울" in title else "경기" if "경기" in title else "인천" if "인천" in title else None
     else:
         return None
     if not region:
@@ -206,7 +208,7 @@ def make_notice(row):
     kind = str(row.get("AIS_TP_CD_NM") or "").strip()
     broad = str(row.get("UPP_AIS_TP_NM") or "").strip()
     combined = title + " " + kind + " " + broad
-    if any(k in combined for k in ("상가", "토지", "주차장")):
+    if any(k in combined for k in ("상가", "토지", "주차장", "어린이집 운영", "어린이집운영")):
         return None
     if any(k in combined for k in ("분양", "신혼희망타운")) and not any(k in combined for k in ("임대", "전세", "행복주택")):
         typ = "공공분양"
@@ -255,7 +257,7 @@ def main():
         except (OSError, ValueError, KeyError, TypeError) as exc:
             print("WARNING: prior LH dates unavailable:", exc)
     for category in ("06", "13", "05", "39"):
-        for page in range(1, 11):
+        for page in range(1, 51):
             chunk = get_page(category, page)
             counts["raw"] += len(chunk)
             for row in chunk:
@@ -277,6 +279,9 @@ def main():
     if not notices:
         print("WARNING: LH returned no usable Seoul/Gyeonggi notices. Existing LH data preserved.")
         return
+    for uid, old in previous.items():
+        if uid not in notices and old.get("end", "") >= TODAY.isoformat():
+            notices[uid] = old
     output = Path(__file__).with_name("lh_notices.json")
     output.write_text(json.dumps({"entries": sorted(notices.values(), key=lambda n: n["start"])}, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"LH public notices: {len(notices)} entries; application={counts['application']}, publication={counts['publication']}")
