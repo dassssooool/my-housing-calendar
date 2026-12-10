@@ -134,6 +134,23 @@
       "isSample": false
     },
     {
+      "id": "LH-1c38466cea88b44806",
+      "title": "인천가정2 B2블록 공공분양 잔여세대 입주자모집공고(순번추첨 동호지정)",
+      "agency": "LH",
+      "region": "인천",
+      "type": "공공분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-10-30",
+      "end": "2026-10-30",
+      "eventKind": "publication",
+      "dateSource": "LH announcement date",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061198&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
+      "isSample": false
+    },
+    {
       "id": "LH-ea27df8b8c85574683",
       "title": "안산신길2 A-6블록 신혼희망타운(공공분양) 입주자모집공고",
       "agency": "LH",
@@ -149,6 +166,73 @@
       "dateSource": "LH announcement date",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061189&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
       "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 공공분양(신혼희망)",
+      "isSample": false
+    },
+    {
+      "id": "LH-bd5e056ee0e541f8a2",
+      "title": "인천가정2 A-2블록 신혼희망타운(공공분양) 잔여세대 추가 입주자모집공고",
+      "agency": "LH",
+      "region": "인천",
+      "type": "공공분양",
+      "targets": [
+        "신혼부부",
+        "일반공급"
+      ],
+      "start": "2026-10-30",
+      "end": "2026-10-30",
+      "eventKind": "publication",
+      "dateSource": "LH announcement date",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061197&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
+      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 공공분양(신혼희망)",
+      "isSample": false
+    },
+    {
+      "id": "LH-b30fa03ee275eadb59",
+      "title": "인천부평(도시재생뉴딜) 행복주택 입주자 최초 모집",
+      "agency": "LH",
+      "region": "인천",
+      "type": "공공임대",
+      "targets": [],
+      "start": "2026-11-02",
+      "end": "2026-11-04",
+      "eventKind": "application",
+      "dateSource": "LH 공식 공급일정 접수기간",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020925&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "memo": "청약 접수기간 2026-11-02~2026-11-04 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
+      "id": "LH-0183238a19ae112b02",
+      "title": "[정정공고][인천지역본부] 일반 매입임대주택 입주자 모집 공고(인천,부천)",
+      "agency": "LH",
+      "region": "인천",
+      "type": "공공임대",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-11-03",
+      "end": "2026-11-03",
+      "eventKind": "application",
+      "dateSource": "LH official detail application period",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020945&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "memo": "청약 접수기간 2026-11-03~2026-11-03 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
+      "id": "LH-1ba6df6271dcd34dcf",
+      "title": "[인천지역본부] 일반 매입임대주택 입주자 모집 공고(인천,부천)",
+      "agency": "LH",
+      "region": "인천",
+      "type": "공공임대",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-11-03",
+      "end": "2026-11-03",
+      "eventKind": "application",
+      "dateSource": "LH official detail application period",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020931&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "memo": "청약 접수기간 2026-11-03~2026-11-03 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
       "isSample": false
     },
     {
@@ -380,6 +464,40 @@
       "isSample": false
     },
     {
+      "id": "LH-a09307ea2b51ad9b5b",
+      "title": "[정정공고]'26년 11월 인천시 남동구 국민임대주택 예비입주자 모집 공고(2026.11.05.)",
+      "agency": "LH",
+      "region": "인천",
+      "type": "공공임대",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-11-16",
+      "end": "2026-11-17",
+      "eventKind": "application",
+      "dateSource": "LH 공식 공급일정 접수기간",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021031&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+      "memo": "청약 접수기간 2026-11-16~2026-11-17 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
+      "id": "LH-4d7f00d24f93ecb18d",
+      "title": "'26년 11월 인천시 남동구 국민임대주택 예비입주자 모집 공고(2026.11.05.)",
+      "agency": "LH",
+      "region": "인천",
+      "type": "공공임대",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-11-16",
+      "end": "2026-11-17",
+      "eventKind": "application",
+      "dateSource": "LH 공식 공급일정 접수기간",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020987&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+      "memo": "청약 접수기간 2026-11-16~2026-11-17 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
       "id": "LH-9e8f876f92af12f472",
       "title": "연천전곡1단지 국민임대주택 예비입주자 모집공고(2026.11.05.)",
       "agency": "LH",
@@ -414,18 +532,37 @@
       "isSample": false
     },
     {
-      "id": "LH-16d087e440fccb0f7f",
-      "title": "NHF제13호 화성봉담2 그랑드비체5단지 가정어린이집 운영예정자 모집 공고",
+      "id": "LH-b4e33e09a066f0e0cb",
+      "title": "[정정공고]인천논현2단지 국임임대주택 예비입주자 모집 공고",
       "agency": "LH",
-      "region": "경기",
+      "region": "인천",
       "type": "공공임대",
-      "targets": [],
-      "start": "2026-11-17",
-      "end": "2026-11-17",
-      "eventKind": "publication",
-      "dateSource": "LH announcement date",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061209&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=40&mi=1026",
-      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 가정어린이집",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-11-18",
+      "end": "2026-11-20",
+      "eventKind": "application",
+      "dateSource": "LH 공식 공급일정 접수기간",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021026&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+      "memo": "청약 접수기간 2026-11-18~2026-11-20 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
+      "id": "LH-a321a07b567cbdb9b4",
+      "title": "인천논현2단지 국임임대주택 예비입주자 모집 공고",
+      "agency": "LH",
+      "region": "인천",
+      "type": "공공임대",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-11-18",
+      "end": "2026-11-20",
+      "eventKind": "application",
+      "dateSource": "LH 공식 공급일정 접수기간",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021024&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+      "memo": "청약 접수기간 2026-11-18~2026-11-20 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
       "isSample": false
     },
     {
@@ -442,6 +579,21 @@
       "eventKind": "application",
       "dateSource": "LH 공식 공급일정 접수기간",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021068&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+      "memo": "청약 접수기간 2026-11-23~2026-11-25 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
+      "id": "LH-791b8f149e84f29060",
+      "title": "인천산곡 A1블록 행복주택(산곡솔마루아파트) 예비입주자 모집",
+      "agency": "LH",
+      "region": "인천",
+      "type": "공공임대",
+      "targets": [],
+      "start": "2026-11-23",
+      "end": "2026-11-25",
+      "eventKind": "application",
+      "dateSource": "LH 공식 공급일정 접수기간",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021052&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "memo": "청약 접수기간 2026-11-23~2026-11-25 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
       "isSample": false
     },
@@ -640,6 +792,38 @@
       "isSample": false
     },
     {
+      "id": "LH-8b40e4fd2fd2886355",
+      "title": "학익 SK VIEW(학익 1구역 주택재개발정비사업) 국민임대주택 입주자 모집 공고(당해 사업지구 철거민)",
+      "agency": "LH",
+      "region": "인천",
+      "type": "공공임대",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-03",
+      "eventKind": "application",
+      "dateSource": "LH 공식 공급일정 접수기간",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021117&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+      "memo": "청약 접수기간 2026-12-01~2026-12-03 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
+      "id": "LH-7d7d8a6da437519cfc",
+      "title": "'26년 11월 인천시(남동구) 행복주택 입주자격완화 예비입주자 모집",
+      "agency": "LH",
+      "region": "인천",
+      "type": "공공임대",
+      "targets": [],
+      "start": "2026-12-01",
+      "end": "2026-12-03",
+      "eventKind": "application",
+      "dateSource": "LH 공식 공급일정 접수기간",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021099&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "memo": "청약 접수기간 2026-12-01~2026-12-03 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
       "id": "LH-cf54d34b9cec643712",
       "title": "[정정공고][경기북부] 2026년 3차 신혼·신생아 매입임대Ⅰ예비입주자 모집 공고",
       "agency": "LH",
@@ -708,6 +892,21 @@
       "isSample": false
     },
     {
+      "id": "LH-bf6bca7c8ff2eb1b28",
+      "title": "인천논현 LH16단지 (인천논현4 1블록) 창업지원주택 입주자 모집[인정업종 확대, 선착순동호지정, 선계약후검증](입주자모집공고일 : 2026.11.19.)",
+      "agency": "LH",
+      "region": "인천",
+      "type": "공공임대",
+      "targets": [],
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "eventKind": "application",
+      "dateSource": "LH 공식 공급일정 접수기간",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021121&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "memo": "청약 접수기간 2026-12-02~2026-12-02 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
       "id": "LH-78f166fc4de90d177a",
       "title": "[정정공고]수원시지역 호매실21단지, 고등2단지 행복주택 입주자격완화[선계약 후검증] 입주자 모집(2026.11.23)",
       "agency": "LH",
@@ -772,20 +971,37 @@
       "isSample": false
     },
     {
-      "id": "LH-9f61eb4596954766a4",
-      "title": "위례 A2-7블록 신혼희망타운 행복주택 가정어린이집 운영예정자 모집공고",
+      "id": "LH-9d1bfec280a988c97e",
+      "title": "옹진백령 영구임대(마을정비형) 예비입주자 모집 공고",
       "agency": "LH",
-      "region": "경기",
+      "region": "인천",
       "type": "공공임대",
       "targets": [
-        "신혼부부"
+        "일반공급"
       ],
       "start": "2026-12-08",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "eventKind": "application",
       "dateSource": "LH 공식 공급일정 접수기간",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021058&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=40&mi=1026",
-      "memo": "청약 접수기간 2026-12-08~2026-12-08 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021055&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+      "memo": "청약 접수기간 2026-12-08~2026-12-09 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
+      "id": "LH-a3c4c57ee2e283c588",
+      "title": "옹진백령 영구임대(공공실버) 예비입주자 모집 공고",
+      "agency": "LH",
+      "region": "인천",
+      "type": "공공임대",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-08",
+      "end": "2026-12-09",
+      "eventKind": "application",
+      "dateSource": "LH 공식 공급일정 접수기간",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021054&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
+      "memo": "청약 접수기간 2026-12-08~2026-12-09 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
       "isSample": false
     },
     {
@@ -804,6 +1020,21 @@
       "dateSource": "LH 공식 공급일정 접수기간",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021137&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
       "memo": "청약 접수기간 2026-12-08~2026-12-10 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
+      "id": "LH-df04f08ff43c46a45b",
+      "title": "화성동탄2 C-27블록 오피스텔 분양광고",
+      "agency": "LH",
+      "region": "경기",
+      "type": "공공분양",
+      "targets": [],
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "eventKind": "publication",
+      "dateSource": "LH announcement date",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061218&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
       "isSample": false
     },
     {
@@ -922,6 +1153,21 @@
       "isSample": false
     },
     {
+      "id": "LH-2a5233a84618d6622a",
+      "title": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
+      "agency": "LH",
+      "region": "경기",
+      "type": "공공임대",
+      "targets": [],
+      "start": "2026-12-21",
+      "end": "2026-12-23",
+      "eventKind": "application",
+      "dateSource": "LH 공식 공급일정 접수기간",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "memo": "청약 접수기간 2026-12-21~2026-12-23 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
       "id": "LH-b7624003acf1240f1f",
       "title": "20261207_부천시 행복주택 예비입주자 모집공고",
       "agency": "LH",
@@ -937,17 +1183,36 @@
       "isSample": false
     },
     {
-      "id": "LH-0592dc79af26c256b7",
-      "title": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
+      "id": "LH-87d123046f1d797ebf",
+      "title": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
       "agency": "LH",
-      "region": "서울",
+      "region": "경기",
       "type": "공공임대",
-      "targets": [],
+      "targets": [
+        "청년"
+      ],
       "start": "2026-12-21",
       "end": "2026-12-23",
       "eventKind": "application",
       "dateSource": "LH official detail application period",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "memo": "청약 접수기간 2026-12-21~2026-12-23 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
+      "id": "LH-0a73f347822456b2f7",
+      "title": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
+      "agency": "LH",
+      "region": "경기",
+      "type": "공공임대",
+      "targets": [
+        "청년"
+      ],
+      "start": "2026-12-21",
+      "end": "2026-12-23",
+      "eventKind": "application",
+      "dateSource": "LH official detail application period",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "memo": "청약 접수기간 2026-12-21~2026-12-23 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
       "isSample": false
     },
@@ -965,6 +1230,21 @@
       "eventKind": "application",
       "dateSource": "LH official detail application period",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "memo": "청약 접수기간 2026-12-21~2026-12-23 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
+      "id": "LH-0592dc79af26c256b7",
+      "title": "[서울지역본부] 고령자 매입임대주택 예비입주자 모집공고",
+      "agency": "LH",
+      "region": "서울",
+      "type": "공공임대",
+      "targets": [],
+      "start": "2026-12-21",
+      "end": "2026-12-23",
+      "eventKind": "application",
+      "dateSource": "LH official detail application period",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "memo": "청약 접수기간 2026-12-21~2026-12-23 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
       "isSample": false
     }
