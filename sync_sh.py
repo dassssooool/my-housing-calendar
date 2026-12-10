@@ -78,9 +78,9 @@ def application_period(source):
     date = r"(\d{4})[.\-/]\s*(\d{1,2})[.\-/]\s*(\d{1,2})\.?"
     end_date = r"(?:(\d{4})[.\-/]\s*)?(\d{1,2})[.\-/]\s*(\d{1,2})\.?"
     pattern = (
-        r"(?<!서류)(?:청약\s*접수기간|청약\s*신청기간|접수기간|신청접수기간)"
+        r"(?<!서류)(?:청약\s*접수(?:\s*기간|\s*일정)?|청약\s*신청(?:\s*기간)?|접수\s*기간|신청\s*접수\s*기간|인터넷\s*접수)"
         r"\s*[:：]?\s*" + date
-        + r"[^0-9~～∼]{0,30}[~～∼]\s*" + end_date
+        + r"[^~～∼]{0,45}[~～∼]\s*" + end_date
     )
     periods = []
     for match in re.finditer(pattern, text):
@@ -101,7 +101,7 @@ def application_period(source):
 def enrich_notice(item):
     notice, source = item
     if not source:
-        return notice
+        source = notice["detailUrl"]
     for attempt in range(3):
         try:
             with urlopen(Request(source, headers={"User-Agent": "HousingCalendar/1.1"}), timeout=20) as response:
@@ -168,7 +168,7 @@ def main():
         key=lambda notice: notice["start"],
     )
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"SH announcements merged: {len(sh)}")
+    print(f"SH announcements merged: {len(sh)}; application={sum(n.get('eventKind') == 'application' for n in sh)}; publication={sum(n.get('eventKind') == 'publication' for n in sh)}")
 
 
 if __name__ == "__main__":
