@@ -33,6 +33,7 @@ jobs:
             exit 1
           fi
       - name: Fetch official notices
+        id: apply_sync
         env:
           APPLYHOME_API_KEY: ${{ secrets.APPLYHOME_API_KEY }}
         run: python sync_applyhome.py
@@ -48,8 +49,10 @@ jobs:
           if [ -f lh_notices.json ]; then git add lh_notices.json; fi
           git diff --cached --quiet || (git commit -m 'Update housing notices' && git push)
       - name: Notify Telegram of update result
-        if: ${{ success() || (failure() && (steps.lh_sync.outcome == 'failure' || steps.sh_sync.outcome == 'failure')) }}
+        if: ${{ always() }}
         env:
+          JOB_STATUS: ${{ job.status }}
+          APPLY_SYNC_OUTCOME: ${{ steps.apply_sync.outcome }}
           LH_SYNC_REASON: ${{ steps.lh_sync.outputs.reason }}
           SH_SYNC_OUTCOME: ${{ steps.sh_sync.outcome }}
           LH_SYNC_OUTCOME: ${{ steps.lh_sync.outcome }}
@@ -58,6 +61,8 @@ jobs:
         run: |
           python - <<'PY'
           import os
+          import json
+          from collections import Counter
           import urllib.error
           import urllib.parse
           import urllib.request
@@ -73,8 +78,17 @@ jobs:
               summary = f"⚠️ 청약 캘린더 업데이트 실패\n실패 사유: {reason}"
           elif os.environ["SH_SYNC_OUTCOME"] == "failure":
               summary = "⚠️ 청약 캘린더 업데이트 실패: SH 공고 수집 오류"
+          elif os.environ["APPLY_SYNC_OUTCOME"] == "failure":
+              summary = "⚠️ 청약 캘린더 업데이트 실패: 청약홈 수집 오류"
+          elif os.environ["JOB_STATUS"] != "success":
+              summary = "⚠️ 청약 캘린더 업데이트 실패: 실행 로그 확인 필요"
           else:
               summary = "✅ 청약 캘린더 업데이트 완료"
+              with open("notices.json", encoding="utf-8") as f:
+                  entries = json.load(f)["entries"]
+              for agency in ("LH", "SH", "청약홈"):
+                  counts = Counter(n.get("eventKind") for n in entries if n.get("agency") == agency)
+                  summary += f"\n{agency}: 접수일 확인 {counts['application']}건 / 미정 {counts['publication']}건"
           text = f"{summary}\n실행 기록: {run_url}"
           body = urllib.parse.urlencode({"chat_id": chat_id, "text": text}).encode()
           try:
