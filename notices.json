@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-12T09:02:38.925473+00:00",
+  "exportedAt": "2026-12-13T07:17:25.705375+00:00",
   "entries": [
     {
       "id": "SH-282546",
@@ -1111,57 +1111,6 @@
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=20&cp=2&supplyType=publicLease"
     },
     {
-      "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950078-2026950078",
-      "title": "해링턴 스퀘어 과천",
-      "agency": "청약홈",
-      "region": "경기",
-      "type": "민간임대",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-08",
-      "end": "2026-09-08",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "http://www.해링턴스퀘어과천.com",
-      "memo": "청약홈 API · 오피스텔·도시형·민간임대 · 모집공고일 2026-09-03. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950076-2026950076",
-      "title": "목동윤슬자이",
-      "agency": "청약홈",
-      "region": "서울",
-      "type": "민간임대",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-08",
-      "end": "2026-09-08",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://xi.co.kr/MDX",
-      "memo": "청약홈 API · 오피스텔·도시형·민간임대 · 모집공고일 2026-09-03. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "id": "APPLYHOME-잔여세대-2026910228-2026910228",
-      "title": "남양주 진접 서한이다음(S1BL)",
-      "agency": "청약홈",
-      "region": "경기",
-      "type": "민간분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-08",
-      "end": "2026-09-08",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://nj-seohan.com",
-      "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-09-03. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
       "id": "SH-310041",
       "title": "2026년 재개발임대주택 일반모집 공고(2026. 9. 9.)",
       "agency": "SH",
@@ -1191,23 +1140,6 @@
       "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-09-09~2026-09-11.",
       "isSample": false,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=18&cp=2&supplyType=publicLease"
-    },
-    {
-      "id": "APPLYHOME-APT-2026000394-2026000394",
-      "title": "더샵 여주역더퍼스트",
-      "agency": "청약홈",
-      "region": "경기",
-      "type": "민간분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-14",
-      "end": "2026-09-16",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://더샵여주역더퍼스트.kr",
-      "memo": "청약홈 API · APT · 모집공고일 2026-09-03. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
     },
     {
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950081-2026950081",
