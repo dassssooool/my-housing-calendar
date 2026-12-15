@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-14T07:22:14.131519+00:00",
+  "exportedAt": "2026-12-15T13:38:47.835644+00:00",
   "entries": [
     {
       "id": "SH-282546",
@@ -65,7 +65,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=282650",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-01-20~2025-01-22.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=88&cp=9&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=89&cp=9&supplyType=publicLease"
     },
     {
       "id": "SH-285742",
@@ -96,7 +96,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=287466",
       "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-05-07~2025-05-09.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=83&cp=8&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=84&cp=8&supplyType=publicLease"
     },
     {
       "id": "SH-288199",
@@ -129,7 +129,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=289048",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-06-16~2025-06-20.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=81&cp=8&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=82&cp=8&supplyType=publicLease"
     },
     {
       "id": "SH-290172",
@@ -145,7 +145,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=290172",
       "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-07-11~2025-07-15.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=80&cp=8&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=81&cp=8&supplyType=publicLease"
     },
     {
       "id": "SH-290219",
@@ -163,7 +163,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=290219",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-07-21~2025-07-23.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=79&cp=8&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=80&cp=8&supplyType=publicLease"
     },
     {
       "id": "SH-292305",
@@ -194,7 +194,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=292541",
       "memo": "세부유형: 국민공공임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-09-03~2025-09-05.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=77&cp=8&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=78&cp=8&supplyType=publicLease"
     },
     {
       "id": "SH-293061",
@@ -257,7 +257,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=296645",
       "memo": "세부유형: 희망하우징. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-12-08~2025-12-10.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=73&cp=7&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=74&cp=7&supplyType=publicLease"
     },
     {
       "id": "SH-297335",
@@ -290,7 +290,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=296598",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-12-15~2025-12-19.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=72&cp=7&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=73&cp=7&supplyType=publicLease"
     },
     {
       "id": "SH-296501",
@@ -306,7 +306,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=296501",
       "memo": "세부유형: 장기안심주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-12-29~2025-12-31.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=70&cp=7&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=71&cp=7&supplyType=publicLease"
     },
     {
       "id": "SH-299476",
@@ -341,7 +341,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=304699",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-01-12~2026-01-14.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=69&cp=7&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=70&cp=7&supplyType=publicLease"
     },
     {
       "id": "SH-299475",
@@ -359,7 +359,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=299475",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-01-15~2026-01-16.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=68&cp=7&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=69&cp=7&supplyType=publicLease"
     },
     {
       "id": "SH-298109",
@@ -375,7 +375,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=298109",
       "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-01-16~2026-01-20.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=64&cp=6&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=65&cp=6&supplyType=publicLease"
     },
     {
       "id": "SH-299479",
@@ -393,7 +393,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=299479",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-01-21~2026-01-23.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=66&cp=6&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=67&cp=7&supplyType=publicLease"
     },
     {
       "id": "SH-299109",
@@ -409,7 +409,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=299109",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-01-26~2026-01-28.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=63&cp=6&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=64&cp=6&supplyType=publicLease"
     },
     {
       "id": "SH-299904",
@@ -664,7 +664,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=303656",
       "memo": "세부유형: 장기안심주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-05-11~2026-05-13.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=46&cp=5&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=47&cp=5&supplyType=publicLease"
     },
     {
       "id": "SH-304405",
@@ -714,7 +714,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=304106",
       "memo": "세부유형: 희망하우징. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-05-26~2026-05-28.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=44&cp=5&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=45&cp=5&supplyType=publicLease"
     },
     {
       "id": "SH-305517",
@@ -732,7 +732,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=305517",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-06-01~2026-06-19.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=43&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=44&cp=5&supplyType=publicLease"
     },
     {
       "id": "SH-304925",
@@ -748,7 +748,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=304925",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-06-09~2026-06-11.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=38&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=39&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-305240",
@@ -766,7 +766,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=305240",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-06-15~2026-06-19.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=39&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=40&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-304864",
@@ -782,7 +782,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=304864",
       "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-06-15~2026-06-17.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=40&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=41&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-306065",
@@ -800,7 +800,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=306065",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-07-06~2026-07-08.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=35&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=36&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-306011",
@@ -816,7 +816,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=306011",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-07-06~2026-07-08.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=36&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=37&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-306205",
@@ -832,7 +832,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=306205",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-07-09~2026-07-10.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=31&cp=3&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=32&cp=3&supplyType=publicLease"
     },
     {
       "id": "SH-306066",
@@ -848,7 +848,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=306066",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-07-09~2026-07-10.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=34&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=35&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-306218",
@@ -866,7 +866,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=306218",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-07-13~2026-07-15.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=32&cp=3&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=33&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-306214",
@@ -884,7 +884,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=306214",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-07-13~2026-07-15.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=33&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=34&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-306986",
@@ -915,7 +915,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=306722",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-07-20~2026-07-21.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=30&cp=3&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=31&cp=3&supplyType=publicLease"
     },
     {
       "id": "SH-308394",
@@ -961,7 +961,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=308167",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-08-13~2026-08-14.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=27&cp=3&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=28&cp=3&supplyType=publicLease"
     },
     {
       "id": "SH-308123",
@@ -977,7 +977,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=308123",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-08-13~2026-08-14.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=28&cp=3&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=29&cp=3&supplyType=publicLease"
     },
     {
       "id": "SH-308944",
@@ -1074,7 +1074,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=308644",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-08-31~2026-09-02.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=24&cp=3&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=25&cp=3&supplyType=publicLease"
     },
     {
       "id": "SH-308340",
@@ -1090,7 +1090,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=308340",
       "memo": "세부유형: 국민공공임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-09-01~2026-09-03.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=23&cp=3&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=24&cp=3&supplyType=publicLease"
     },
     {
       "id": "SH-308971",
@@ -1108,7 +1108,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=308971",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-09-03~2026-09-04.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=20&cp=2&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=21&cp=2&supplyType=publicLease"
     },
     {
       "id": "SH-310041",
@@ -1139,9 +1139,10 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=309337",
       "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-09-09~2026-09-11.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=18&cp=2&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=19&cp=2&supplyType=publicLease"
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950081-2026950081",
       "title": "테라스99 동탄",
       "agency": "청약홈",
@@ -1159,6 +1160,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950080-2026950080",
       "title": "힐스테이트 송파더그리드",
       "agency": "청약홈",
@@ -1176,6 +1178,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910232-2026910232",
       "title": "역북 서희스타힐스 프라임시티(조합원 취소분)",
       "agency": "청약홈",
@@ -1193,6 +1196,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910227-2026910227",
       "title": "한강 푸르지오 리버프론트",
       "agency": "청약홈",
@@ -1210,6 +1214,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910237-2026910237",
       "title": "제일풍경채 검단Ⅳ",
       "agency": "청약홈",
@@ -1227,6 +1232,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910235-2026910235",
       "title": "청계 노르웨이숲(12차)",
       "agency": "청약홈",
@@ -1244,6 +1250,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910233-2026910233",
       "title": "드파인 아르티아(2차)",
       "agency": "청약홈",
@@ -1261,6 +1268,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910242-2026910242",
       "title": "더샵 송도마리나베이(조합원 자격상실세대 3회차)",
       "agency": "청약홈",
@@ -1278,6 +1286,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910238-2026910238",
       "title": "북오산자이 드포레",
       "agency": "청약홈",
@@ -1295,6 +1304,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-09-21",
+          "end": "2026-09-21"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000449-2026000449",
       "title": "화서역 호수공원 아너스빌",
       "agency": "청약홈",
@@ -1312,6 +1328,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-09-21",
+          "end": "2026-09-21"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000438-2026000438",
       "title": "힐스테이트 고덕엘리스트 A65BL 공공분양주택",
       "agency": "청약홈",
@@ -1329,6 +1352,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-09-21",
+          "end": "2026-09-21"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000437-2026000437",
       "title": "힐스테이트 고덕엘리스트 A12BL 공공분양주택",
       "agency": "청약홈",
@@ -1346,6 +1376,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-09-21",
+          "end": "2026-09-21"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000103-2026000103",
       "title": "더샵 분당하이스트",
       "agency": "청약홈",
@@ -1363,6 +1400,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-09-21",
+          "end": "2026-09-21"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000314-2026000314",
       "title": "중동역 다채로움 더원",
       "agency": "청약홈",
@@ -1380,6 +1424,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-09-21",
+          "end": "2026-09-21"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000431-2026000431",
       "title": "오남역 서희스타힐스 여의재 3단지 (조합원 취소분)",
       "agency": "청약홈",
@@ -1397,6 +1448,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950082-2026950082",
       "title": "신대방역 더하이브퍼스트",
       "agency": "청약홈",
@@ -1414,6 +1466,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910246-2026910246",
       "title": "용인반도체클러스터 동일하이빌 파크밸리(D1-1블록)",
       "agency": "청약홈",
@@ -1431,6 +1484,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910241-2026910241",
       "title": "두산위브더제니스 부천",
       "agency": "청약홈",
@@ -1448,6 +1502,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950084-2026950084",
       "title": "호반써밋 풍무Ⅱ",
       "agency": "청약홈",
@@ -1465,6 +1520,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-09-22",
+          "end": "2026-09-22"
+        }
+      ],
       "id": "APPLYHOME-잔여세대-2026930031-2026930031",
       "title": "철산자이 브리에르",
       "agency": "청약홈",
@@ -1482,6 +1544,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910236-2026910236",
       "title": "철산자이 더 헤리티지",
       "agency": "청약홈",
@@ -1499,6 +1562,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910244-2026910244",
       "title": "더 리치먼드 미아(3차)",
       "agency": "청약홈",
@@ -1516,6 +1580,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910247-2026910247",
       "title": "신천역 에피트(2차)",
       "agency": "청약홈",
@@ -1533,6 +1598,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-APT-2026820011-2026820011",
       "title": "시흥하중지구 A-4블록 신혼희망타운(공공분양) 추가입주자모집",
       "agency": "청약홈",
@@ -1551,6 +1617,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-09-28",
+          "end": "2026-09-28"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000448-2026000448",
       "title": "숭의역 노르웨이숲 더 스카이",
       "agency": "청약홈",
@@ -1568,6 +1641,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950083-2026950083",
       "title": "숭의역 노르웨이숲 더 스카이",
       "agency": "청약홈",
@@ -1585,6 +1659,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026930037-2026930037",
       "title": "과천 푸르지오 벨라르테",
       "agency": "청약홈",
@@ -1602,6 +1677,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-09-28",
+          "end": "2026-09-28"
+        }
+      ],
       "id": "APPLYHOME-잔여세대-2026930036-2026930036",
       "title": "과천 푸르지오 라비엔오",
       "agency": "청약홈",
@@ -1619,6 +1701,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910220-2026910220",
       "title": "아크로 리버스카이(2차)",
       "agency": "청약홈",
@@ -1649,9 +1732,16 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=310107",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-09-28~2026-09-30.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=17&cp=2&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=18&cp=2&supplyType=publicLease"
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-09-29",
+          "end": "2026-09-29"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000453-2026000453",
       "title": "광명 시티프라디움 에듀하임",
       "agency": "청약홈",
@@ -1682,7 +1772,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=310258",
       "memo": "세부유형: 희망하우징. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-10-01~2026-10-02.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=13&cp=2&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=14&cp=2&supplyType=publicLease"
     },
     {
       "id": "SH-310673",
@@ -1698,9 +1788,10 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=310673",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-10-02~2026-10-06.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=12&cp=2&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=13&cp=2&supplyType=publicLease"
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910253-2026910253",
       "title": "오남역 서희스타힐스 여의재 1단지",
       "agency": "청약홈",
@@ -1718,6 +1809,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910250-2026910250",
       "title": "신림스카이아파트(20차)",
       "agency": "청약홈",
@@ -1735,6 +1827,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910251-2026910251",
       "title": "충정로역자이르네",
       "agency": "청약홈",
@@ -1752,6 +1845,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026930040-2026930040",
       "title": "강변역 센트럴 아이파크",
       "agency": "청약홈",
@@ -1769,6 +1863,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950085-2026950085",
       "title": "잠실에떼르넬비욘드",
       "agency": "청약홈",
@@ -1786,6 +1881,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-10-07",
+          "end": "2026-10-07"
+        }
+      ],
       "id": "APPLYHOME-잔여세대-2026930038-2026930038",
       "title": "고양 장항 아테라",
       "agency": "청약홈",
@@ -1818,6 +1920,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-10-12",
+          "end": "2026-10-12"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000468-2026000468",
       "title": "쌍용 더 플래티넘 한강",
       "agency": "청약홈",
@@ -1835,6 +1944,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-10-12",
+          "end": "2026-10-12"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000463-2026000463",
       "title": "향남역 그로브 스위첸",
       "agency": "청약홈",
@@ -1852,6 +1968,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-10-12",
+          "end": "2026-10-12"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000386-2026000386",
       "title": "용인 양지 서희스타힐스 하이뷰 (조합원 취소분)",
       "agency": "청약홈",
@@ -1869,6 +1992,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950086-2026950086",
       "title": "더샵 오산역아크시티 오피스텔",
       "agency": "청약홈",
@@ -1886,6 +2010,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910256-2026910256",
       "title": "상동역 롯데캐슬 시그니처",
       "agency": "청약홈",
@@ -1903,6 +2028,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950087-2026950087",
       "title": "당산역 더클래스 한강",
       "agency": "청약홈",
@@ -1935,7 +2061,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=310650",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-10-13~2026-10-15.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=10&cp=1&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=11&cp=1&supplyType=publicLease"
     },
     {
       "id": "SH-310653",
@@ -1953,9 +2079,16 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=310653",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-10-13~2026-10-15.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=11&cp=1&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=12&cp=2&supplyType=publicLease"
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-10-19",
+          "end": "2026-10-19"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000458-2026000458",
       "title": "산곡역자이힐스테이트앤하늘채",
       "agency": "청약홈",
@@ -1973,6 +2106,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-APT-2026820010-2026820010",
       "title": "인천계양 A17블록 신혼희망타운(공공분양)(본청약)",
       "agency": "청약홈",
@@ -1991,6 +2125,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950092-2026950092",
       "title": "목동윤슬자이",
       "agency": "청약홈",
@@ -2008,6 +2143,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950091-2026950091",
       "title": "수원역 아너스빌 플라츠",
       "agency": "청약홈",
@@ -2025,6 +2161,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950077-2026950077",
       "title": "옥정중앙역 대방 디에트르Ⅱ",
       "agency": "청약홈",
@@ -2042,6 +2179,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910262-2026910262",
       "title": "화성 송산 동원로얄듀크 포레(2차)",
       "agency": "청약홈",
@@ -2059,6 +2197,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910263-2026910263",
       "title": "청계 노르웨이숲(13차)",
       "agency": "청약홈",
@@ -2076,6 +2215,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910260-2026910260",
       "title": "의왕역 한신더휴",
       "agency": "청약홈",
@@ -2093,6 +2233,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910259-2026910259",
       "title": "시티오씨엘 9단지 오션파크뷰",
       "agency": "청약홈",
@@ -2110,6 +2251,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910264-2026910264",
       "title": "시흥 은계 에피트(조합원 취소분)",
       "agency": "청약홈",
@@ -2194,6 +2336,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-10-26",
+          "end": "2026-10-26"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000509-2026000509",
       "title": "아크메르 동탄 99",
       "agency": "청약홈",
@@ -2211,6 +2360,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-10-26",
+          "end": "2026-10-26"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000508-2026000508",
       "title": "아크메르 동탄 95",
       "agency": "청약홈",
@@ -2228,6 +2384,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-APT-2026000373-2026000373",
       "title": "고덕강일지구 3단지 토지임대부(본청약)",
       "agency": "청약홈",
@@ -2245,6 +2402,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950093-2026950093",
       "title": "매교역 팰루시드",
       "agency": "청약홈",
@@ -2262,6 +2420,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-10-26",
+          "end": "2026-10-26"
+        }
+      ],
       "id": "APPLYHOME-잔여세대-2026930044-2026930044",
       "title": "한화포레나 영흥숲",
       "agency": "청약홈",
@@ -2279,6 +2444,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910268-2026910268",
       "title": "신천역 에피트(3차)",
       "agency": "청약홈",
@@ -2296,6 +2462,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910265-2026910265",
       "title": "한화포레나 영흥숲(3차)",
       "agency": "청약홈",
@@ -2313,6 +2480,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950088-2026950088",
       "title": "GD 메트로 타워",
       "agency": "청약홈",
@@ -2330,6 +2498,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910271-2026910271",
       "title": "힐스테이트 레이크 송도 4차(2차)",
       "agency": "청약홈",
@@ -2347,6 +2516,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910270-2026910270",
       "title": "충정로역자이르네(2차)",
       "agency": "청약홈",
@@ -2398,6 +2568,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950094-2026950094",
       "title": "대방역 여의도 더로드캐슬",
       "agency": "청약홈",
@@ -2485,6 +2656,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-APT-2026820012-2026820012",
       "title": "시흥하중지구 A1블록 신혼희망타운(공공분양) 추가입주자모집공고",
       "agency": "청약홈",
@@ -2503,6 +2675,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-02",
+          "end": "2026-11-02"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000532-2026000532",
       "title": "계양신도시 카이브 유보라(AC4BL)",
       "agency": "청약홈",
@@ -2520,6 +2699,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-APT-2026000531-2026000531",
       "title": "시흥거모지구 S-1블록 공공분양(본청약)",
       "agency": "청약홈",
@@ -2537,6 +2717,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-02",
+          "end": "2026-11-02"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000530-2026000530",
       "title": "계양신도시 카이브 유보라(AC3BL)",
       "agency": "청약홈",
@@ -2554,6 +2741,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-02",
+          "end": "2026-11-02"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000518-2026000518",
       "title": "GTX운정중앙역 시티프라디움 4단지(후속사업)",
       "agency": "청약홈",
@@ -2571,6 +2765,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-02",
+          "end": "2026-11-02"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000517-2026000517",
       "title": "GTX운정중앙역 시티프라디움 3단지(후속사업)",
       "agency": "청약홈",
@@ -2588,6 +2789,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-02",
+          "end": "2026-11-02"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000496-2026000496",
       "title": "청라 아크원 푸르지오",
       "agency": "청약홈",
@@ -2605,6 +2813,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-02",
+          "end": "2026-11-02"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000502-2026000502",
       "title": "화성 향남 롯데캐슬 시그니처",
       "agency": "청약홈",
@@ -2622,6 +2837,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026930043-2026930043",
       "title": "과천 디에트르 퍼스티지(S2BL)",
       "agency": "청약홈",
@@ -2639,6 +2855,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910278-2026910278",
       "title": "숭의역 노르웨이숲 더 스카이",
       "agency": "청약홈",
@@ -2656,6 +2873,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910275-2026910275",
       "title": "더샵 분당하이스트",
       "agency": "청약홈",
@@ -2673,6 +2891,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-02",
+          "end": "2026-11-02"
+        }
+      ],
       "id": "APPLYHOME-잔여세대-2026930042-2026930042",
       "title": "파주 운정신도시 우미 린 더 센텀",
       "agency": "청약홈",
@@ -2690,6 +2915,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910269-2026910269",
       "title": "화서역 호수공원 아너스빌",
       "agency": "청약홈",
@@ -2707,6 +2933,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910257-2026910257",
       "title": "파주 운정신도시 우미 린 더 센텀",
       "agency": "청약홈",
@@ -2906,6 +3133,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-APT-2026000533-2026000533",
       "title": "안산신길2지구 B-1블록 공공분양주택(본청약)",
       "agency": "청약홈",
@@ -2923,6 +3151,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-09",
+          "end": "2026-11-09"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000528-2026000528",
       "title": "광교 자연앤 센트레빌(A17BL) 공공분양주택",
       "agency": "청약홈",
@@ -2940,6 +3175,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-09",
+          "end": "2026-11-09"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000527-2026000527",
       "title": "광교 자연앤 센트레빌(A17BL) 지분적립형 분양주택",
       "agency": "청약홈",
@@ -2957,6 +3199,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-09",
+          "end": "2026-11-09"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000515-2026000515",
       "title": "평택 고덕 우미 린 더 프리미어",
       "agency": "청약홈",
@@ -2974,6 +3223,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-09",
+          "end": "2026-11-09"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000472-2026000472",
       "title": "구리갈매역세권 B-1블록 신안인스빌 디센트",
       "agency": "청약홈",
@@ -2991,6 +3247,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-09",
+          "end": "2026-11-09"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000535-2026000535",
       "title": "중앙하이츠 구성 플랫폼시티",
       "agency": "청약홈",
@@ -3008,6 +3271,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-09",
+          "end": "2026-11-09"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000525-2026000525",
       "title": "엘리프 시흥 더프라임",
       "agency": "청약홈",
@@ -3025,6 +3295,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-09",
+          "end": "2026-11-09"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000499-2026000499",
       "title": "한화포레나 지제역",
       "agency": "청약홈",
@@ -3042,6 +3319,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950096-2026950096",
       "title": "옥정중앙역 대방 디에트르Ⅱ",
       "agency": "청약홈",
@@ -3059,6 +3337,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910285-2026910285",
       "title": "더샵 송도그란테르 G5-6블록",
       "agency": "청약홈",
@@ -3076,6 +3355,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910281-2026910281",
       "title": "빌리브센트하이(2차)",
       "agency": "청약홈",
@@ -3106,9 +3386,10 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=312339",
       "memo": "세부유형: 희망하우징. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-11-09~2026-11-11.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=7&cp=1&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=8&cp=1&supplyType=publicLease"
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910282-2026910282",
       "title": "광명 시티프라디움 에듀하임",
       "agency": "청약홈",
@@ -3126,6 +3407,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910279-2026910279",
       "title": "봉담자이 프라이드시티",
       "agency": "청약홈",
@@ -3191,6 +3473,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-APT-2026820014-2026820014",
       "title": "남양주왕숙 A-2블록 신혼희망타운(공공분양) 잔여세대 추가입주자모집공고",
       "agency": "청약홈",
@@ -3209,6 +3492,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910283-2026910283",
       "title": "인천 영종하늘도시 A25블록 대성베르힐(5차)",
       "agency": "청약홈",
@@ -3226,6 +3510,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910280-2026910280",
       "title": "오남역 서희스타힐스 여의재 3단지 (조합원 취소분)",
       "agency": "청약홈",
@@ -3243,6 +3528,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910276-2026910276",
       "title": "인천 검단신도시 AB20-2블록 중흥S-클래스 에듀파크",
       "agency": "청약홈",
@@ -3277,6 +3563,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-APT-2026820015-2026820015",
       "title": "시흥 거모 아테라(시흥거모 A-6BL) 신혼희망타운(공공분양)(본청약)",
       "agency": "청약홈",
@@ -3295,6 +3582,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-16",
+          "end": "2026-11-16"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000557-2026000557",
       "title": "제일풍경채 광주 포에듀",
       "agency": "청약홈",
@@ -3312,6 +3606,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-16",
+          "end": "2026-11-16"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000553-2026000553",
       "title": "의정부역 펠리스타워 양우내안애",
       "agency": "청약홈",
@@ -3329,6 +3630,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-16",
+          "end": "2026-11-16"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000497-2026000497",
       "title": "중화역 라온프라이빗 센트로",
       "agency": "청약홈",
@@ -3346,6 +3654,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-APT-2026820013-2026820013",
       "title": "안산신길2 A-6블록 신혼희망타운(공공분양)(본청약)",
       "agency": "청약홈",
@@ -3364,6 +3673,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950095-2026950095",
       "title": "신대방역 더하이브퍼스트",
       "agency": "청약홈",
@@ -3381,6 +3691,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910297-2026910297",
       "title": "평택 고덕 국제신도시 A-55 대광로제비앙 모아엘가(4차)",
       "agency": "청약홈",
@@ -3398,6 +3709,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910293-2026910293",
       "title": "이천자이 더 리체",
       "agency": "청약홈",
@@ -3415,6 +3727,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910291-2026910291",
       "title": "송도자이 더 스타(3차)",
       "agency": "청약홈",
@@ -3432,6 +3745,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910288-2026910288",
       "title": "안양자이 더 포레스트",
       "agency": "청약홈",
@@ -3449,6 +3763,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910284-2026910284",
       "title": "중동역 다채로움 더원",
       "agency": "청약홈",
@@ -3466,6 +3781,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910290-2026910290",
       "title": "청계 노르웨이숲(14차)",
       "agency": "청약홈",
@@ -3581,6 +3897,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910299-2026910299",
       "title": "용인 양지 서희스타힐스 하이뷰 (조합원 취소분)",
       "agency": "청약홈",
@@ -3647,6 +3964,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-23",
+          "end": "2026-11-23"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000560-2026000560",
       "title": "해링턴 플레이스 문래",
       "agency": "청약홈",
@@ -3664,6 +3988,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-23",
+          "end": "2026-11-23"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000576-2026000576",
       "title": "아르뮤제자이",
       "agency": "청약홈",
@@ -3681,6 +4012,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-23",
+          "end": "2026-11-23"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000457-2026000457",
       "title": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
       "agency": "청약홈",
@@ -3698,6 +4036,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026930046-2026930046",
       "title": "광주 송정 중흥S-클래스 파크뷰",
       "agency": "청약홈",
@@ -3715,6 +4054,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910292-2026910292",
       "title": "검암역 푸르지오 프라베뉴 (B-1BL) 공공분양주택",
       "agency": "청약홈",
@@ -3732,6 +4072,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-23",
+          "end": "2026-11-23"
+        }
+      ],
       "id": "APPLYHOME-잔여세대-2026930045-2026930045",
       "title": "잠실 래미안아이파크",
       "agency": "청약홈",
@@ -3849,6 +4196,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950098-2026950098",
       "title": "아르뮤제자이",
       "agency": "청약홈",
@@ -3866,6 +4214,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910307-2026910307",
       "title": "인천 검단신도시 AB13블록 호반써밋Ⅲ",
       "agency": "청약홈",
@@ -3883,6 +4232,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910300-2026910300",
       "title": "산곡역자이힐스테이트앤하늘채",
       "agency": "청약홈",
@@ -3900,6 +4250,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-25",
+          "end": "2026-11-25"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000505-2026000505",
       "title": "경희궁 에피트",
       "agency": "청약홈",
@@ -3917,6 +4274,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950090-2026950090",
       "title": "중화역 라온프라이빗 센트로",
       "agency": "청약홈",
@@ -3983,6 +4341,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-30",
+          "end": "2026-11-30"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000591-2026000591",
       "title": "소사 휴먼빌",
       "agency": "청약홈",
@@ -4000,6 +4365,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-30",
+          "end": "2026-11-30"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000585-2026000585",
       "title": "고양 한신더휴 퍼스트원",
       "agency": "청약홈",
@@ -4017,6 +4389,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-11-30",
+          "end": "2026-11-30"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000575-2026000575",
       "title": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
       "agency": "청약홈",
@@ -4034,6 +4413,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026930048-2026930048",
       "title": "동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급",
       "agency": "청약홈",
@@ -4051,6 +4431,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910305-2026910305",
       "title": "판교TH212(2차)",
       "agency": "청약홈",
@@ -4068,6 +4449,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910304-2026910304",
       "title": "더샵 분당하이스트(2차)",
       "agency": "청약홈",
@@ -4085,6 +4467,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910303-2026910303",
       "title": "동탄신도시 금강펜테리움 7차 센트럴파크(2차)",
       "agency": "청약홈",
@@ -4194,6 +4577,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950099-2026950099",
       "title": "더샵 퍼스트월드",
       "agency": "청약홈",
@@ -4211,6 +4595,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910311-2026910311",
       "title": "향남역 그로브 스위첸",
       "agency": "청약홈",
@@ -4228,6 +4613,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910302-2026910302",
       "title": "한화포레나 영흥숲(4차)",
       "agency": "청약홈",
@@ -4245,6 +4631,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910301-2026910301",
       "title": "이천 서희스타힐스 SKY (조합원 취소분)",
       "agency": "청약홈",
@@ -4345,6 +4732,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026930047-2026930047",
       "title": "청량리 롯데캐슬 하이루체",
       "agency": "청약홈",
@@ -4458,6 +4846,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-12-07",
+          "end": "2026-12-08"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000612-2026000612",
       "title": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
       "agency": "청약홈",
@@ -4475,6 +4870,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-12-07",
+          "end": "2026-12-07"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000574-2026000574",
       "title": "송도 대광로제비앙 모아엘가",
       "agency": "청약홈",
@@ -4492,6 +4894,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-APT-2026000611-2026000611",
       "title": "병점복합타운 주복1블록 공공분양",
       "agency": "청약홈",
@@ -4509,6 +4912,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950089-2026950089",
       "title": "청라 아크원 푸르지오",
       "agency": "청약홈",
@@ -4526,6 +4930,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-12-07",
+          "end": "2026-12-07"
+        }
+      ],
       "id": "APPLYHOME-잔여세대-2026930049-2026930049",
       "title": "e편한세상 시흥장현 퍼스트베뉴",
       "agency": "청약홈",
@@ -4543,6 +4954,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910313-2026910313",
       "title": "아크메르 동탄 99",
       "agency": "청약홈",
@@ -4560,6 +4972,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910312-2026910312",
       "title": "아크메르 동탄 95",
       "agency": "청약홈",
@@ -4577,6 +4990,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950100-2026950100",
       "title": "호반써밋 에디션 위례",
       "agency": "청약홈",
@@ -4594,6 +5008,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910308-2026910308",
       "title": "화성 향남 롯데캐슬 시그니처",
       "agency": "청약홈",
@@ -4663,6 +5078,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950102-2026950102",
       "title": "왕십리역 어반홈스 A동",
       "agency": "청약홈",
@@ -4680,6 +5096,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950101-2026950101",
       "title": "에르노 플레이스 위례",
       "agency": "청약홈",
@@ -4697,6 +5114,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910310-2026910310",
       "title": "계양신도시 카이브 유보라(AC3BL)",
       "agency": "청약홈",
@@ -4714,6 +5132,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910309-2026910309",
       "title": "계양신도시 카이브 유보라(AC4BL)",
       "agency": "청약홈",
@@ -4780,6 +5199,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-12-14",
+          "end": "2026-12-15"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000595-2026000595",
       "title": "용인반도체클러스터 라온프라이빗 파크원",
       "agency": "청약홈",
@@ -4797,6 +5223,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-APT-2026000619-2026000619",
       "title": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
       "agency": "청약홈",
@@ -4814,6 +5241,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-12-14",
+          "end": "2026-12-14"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000547-2026000547",
       "title": "서초 롯데캐슬 아트팰리스",
       "agency": "청약홈",
@@ -4831,6 +5265,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-12-14",
+          "end": "2026-12-14"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000618-2026000618",
       "title": "의왕역 한신더휴(조합원 취소분)",
       "agency": "청약홈",
@@ -4848,6 +5289,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910315-2026910315",
       "title": "중앙하이츠 구성 플랫폼시티",
       "agency": "청약홈",
@@ -4865,6 +5307,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910321-2026910321",
       "title": "청라 아크원 푸르지오",
       "agency": "청약홈",
@@ -4882,6 +5325,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910320-2026910320",
       "title": "평택 고덕 우미 린 더 프리미어",
       "agency": "청약홈",
@@ -4982,6 +5426,40 @@
       "isSample": false
     },
     {
+      "id": "LH-a8f7e1344de9eb4ae7",
+      "title": "[정정공고]의정부법조타운 S1블록 공공분양주택 입주자모집공고",
+      "agency": "LH",
+      "region": "경기",
+      "type": "공공분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "eventKind": "publication",
+      "dateSource": "LH announcement date",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
+      "isSample": false
+    },
+    {
+      "id": "LH-db6381abb83c5b6d47",
+      "title": "[정정공고]의정부법조타운 S3블록 공공분양주택 입주자모집공고",
+      "agency": "LH",
+      "region": "경기",
+      "type": "공공분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "eventKind": "publication",
+      "dateSource": "LH announcement date",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
+      "isSample": false
+    },
+    {
       "id": "LH-b5a28d12c4f5a79b33",
       "title": "[정정공고]시흥거모 A-10블록 공공분양주택 입주자모집공고",
       "agency": "LH",
@@ -5014,7 +5492,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314150",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-12-14~2026-12-18.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=3&cp=1&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=4&cp=1&supplyType=publicLease"
     },
     {
       "id": "SH-313843",
@@ -5030,9 +5508,10 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843",
       "memo": "세부유형: 장기안심주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-12-14~2026-12-16.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=5&cp=1&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=6&cp=1&supplyType=publicLease"
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-APT-2026000621-2026000621",
       "title": "의정부법조타운지구 S1블록 공공분양주택",
       "agency": "청약홈",
@@ -5050,6 +5529,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-APT-2026000617-2026000617",
       "title": "의정부법조타운지구 S3블록 공공분양주택",
       "agency": "청약홈",
@@ -5067,6 +5547,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910314-2026910314",
       "title": "천왕역 모아엘가 트레뷰(12차)",
       "agency": "청약홈",
@@ -5131,7 +5612,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314144",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-12-15~2026-12-17.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=2&cp=1&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=3&cp=1&supplyType=publicLease"
     },
     {
       "id": "LH-5f75815d0b7ebf5ec8",
@@ -5149,6 +5630,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-APT-2026000644-2026000644",
       "title": "시흥거모지구 A-10블록 공공분양주택(본청약)",
       "agency": "청약홈",
@@ -5166,6 +5648,7 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
       "id": "APPLYHOME-APT-2026000635-2026000635",
       "title": "시흥 은계 에피트(조합원 취소분)(2회차)",
       "agency": "청약홈",
@@ -5183,6 +5666,13 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-12-21",
+          "end": "2026-12-21"
+        }
+      ],
       "id": "APPLYHOME-APT-2026000610-2026000610",
       "title": "남한산성입구역 한신더휴 아르크엘",
       "agency": "청약홈",
@@ -5308,6 +5798,39 @@
       "dateSource": "LH official detail application period",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "memo": "청약 접수기간 2026-12-21~2026-12-23 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
+      "id": "SH-314821",
+      "title": "동작구 신혼부부(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
+      "agency": "SH",
+      "region": "서울",
+      "type": "공공임대",
+      "targets": [
+        "신혼부부"
+      ],
+      "start": "2026-12-21",
+      "end": "2027-01-04",
+      "eventKind": "application",
+      "dateSource": "서울주거포털 SH 상세 접수기간",
+      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314821",
+      "memo": "세부유형: 수요자맞춤형. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-12-21~2027-01-04.",
+      "isSample": false,
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=1&cp=1&supplyType=publicLease"
+    },
+    {
+      "id": "LH-fec513fe84eac49fb0",
+      "title": "장애인 자립특화형 주택 여기가 입주자 모집공고(경기도 김포시)",
+      "agency": "LH",
+      "region": "경기",
+      "type": "공공임대",
+      "targets": [],
+      "start": "2026-12-23",
+      "end": "2026-12-28",
+      "eventKind": "application",
+      "dateSource": "LH official detail application period",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021213&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "memo": "청약 접수기간 2026-12-23~2026-12-28 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
       "isSample": false
     }
   ],
