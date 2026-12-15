@@ -55,7 +55,12 @@ def make_notice(row,kind):
     if '청년' in house:targets.append('청년')
     link=str(row.get('HMPG_ADRES') or '').strip()
     if link and not link.startswith(('https://','http://')):link=''
-    return {'id':'APPLYHOME-'+kind+'-'+no,'title':house,'agency':'청약홈','region':region,
+    rounds=[]
+    for label, prefix in [('특별공급','SPSPLY_RCEPT'),('1순위 해당지역','GNRL_RNK1_CRSPAREA_RCPT'),('1순위 기타지역','GNRL_RNK1_ETC_AREA_RCPT'),('2순위 해당지역','GNRL_RNK2_CRSPAREA_RCPT'),('2순위 기타지역','GNRL_RNK2_ETC_AREA_RCPT')]:
+        a=date(row.get(prefix+'_BGNDE')); b=date(row.get(prefix+'_ENDDE'))
+        if a and b and a<=b:
+            rounds.append({'label':label,'start':a,'end':b})
+    return {'applicationRounds':rounds,'id':'APPLYHOME-'+kind+'-'+no,'title':house,'agency':'청약홈','region':region,
             'type':('공공분양' if ('공공분양' in house or '신혼희망타운' in house or str(row.get('HOUSE_SECD_NM') or '') in ('국민주택','공공분양')) else '민간분양') if kind!='오피스텔·도시형·민간임대' else '민간임대',
             'targets':list(dict.fromkeys(targets)),'start':start,'end':end,
             'eventKind':'application','dateSource':'청약홈 API 접수기간',
