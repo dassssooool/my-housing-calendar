@@ -127,6 +127,8 @@ def collect():
             _, kind, title, posted, *_ = cells
             if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", posted):
                 continue
+            if re.search(r"당첨자\s*(?:및\s*예비(?:입주)?자\s*)?발표|최종\s*청약\s*경쟁률\s*게시|서류심사대상자\s*발표|예비\s*\d+차\s*당첨자\s*발표", title) and not re.search(r"접수\s*안내|추가\s*모집", title):
+                continue
             datetime.date.fromisoformat(posted)
             seq = parse_qs(urlsplit(link).query)["seq"][0]
             targets = [tag for tag, terms in (
