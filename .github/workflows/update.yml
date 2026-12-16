@@ -15,12 +15,14 @@ jobs:
           python-version: '3.12'
       - name: Fetch LH public notices
         id: lh_sync
+        continue-on-error: true
         shell: bash
         env:
           LH_API_KEY: ${{ secrets.LH_API_KEY }}
         run: |
           if [ -z "$LH_API_KEY" ]; then
             echo "LH_API_KEY not configured; LH sync skipped."
+            exit 1
           else
             log=$(mktemp)
             trap 'rm -f "$log"' EXIT
@@ -34,12 +36,30 @@ jobs:
           fi
       - name: Fetch official notices
         id: apply_sync
+        continue-on-error: true
         env:
           APPLYHOME_API_KEY: ${{ secrets.APPLYHOME_API_KEY }}
         run: python sync_applyhome.py
       - name: Merge SH public rental notices
         id: sh_sync
+        continue-on-error: true
         run: python sync_sh.py
+      - name: Reconcile LH cache independently
+        if: ${{ steps.lh_sync.outcome == 'success' }}
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from datetime import datetime, timezone
+          p=Path("notices.json")
+          data=json.loads(p.read_text())
+          lh=json.loads(Path("lh_notices.json").read_text())["entries"]
+          if not lh:
+              raise SystemExit("LH cache empty; refusing to replace")
+          data["entries"]=sorted([n for n in data["entries"] if n.get("agency")!="LH"]+lh,key=lambda n:n["start"])
+          data["exportedAt"]=datetime.now(timezone.utc).isoformat()
+          p.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding="utf-8")
+          PY
       - name: Publish data
         run: |
           git config user.name github-actions[bot]
@@ -89,6 +109,8 @@ jobs:
               for agency in ("LH", "SH", "청약홈"):
                   counts = Counter(n.get("eventKind") for n in entries if n.get("agency") == agency)
                   summary += f"\n{agency}: 접수일 확인 {counts['application']}건 / 미정 {counts['publication']}건"
+          outcomes = {"LH": os.environ["LH_SYNC_OUTCOME"], "SH": os.environ["SH_SYNC_OUTCOME"], "청약홈": os.environ["APPLY_SYNC_OUTCOME"]}
+          summary += "\n" + " / ".join(f"{a}: {'성공' if v == 'success' else '확인 필요'}" for a,v in outcomes.items())
           text = f"{summary}\n실행 기록: {run_url}"
           body = urllib.parse.urlencode({"chat_id": chat_id, "text": text}).encode()
           try:
