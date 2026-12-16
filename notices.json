@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-15T13:38:47.835644+00:00",
+  "exportedAt": "2026-12-16T08:20:56.407702+00:00",
   "entries": [
     {
       "id": "SH-282546",
@@ -30,23 +30,6 @@
       "dateSource": "서울주거포털 공고게시일",
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=282652",
       "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
-      "isSample": false
-    },
-    {
-      "id": "SH-283348",
-      "title": "2024년 3차 청년안심주택(공공임대) 입주자 모집공고(2024. 12. 23.) 최종 청약경쟁률 게시",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [
-        "청년"
-      ],
-      "start": "2025-01-07",
-      "end": "2025-01-07",
-      "eventKind": "publication",
-      "dateSource": "서울주거포털 공고게시일",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=283348",
-      "memo": "세부유형: 청년안심주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
       "isSample": false
     },
     {
@@ -97,21 +80,6 @@
       "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-05-07~2025-05-09.",
       "isSample": false,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=84&cp=8&supplyType=publicLease"
-    },
-    {
-      "id": "SH-288199",
-      "title": "2025년 1차 행복주택 입주자 모집(2025.04.25.공고) 최종 청약 경쟁률 게시",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [],
-      "start": "2025-05-13",
-      "end": "2025-05-13",
-      "eventKind": "publication",
-      "dateSource": "서울주거포털 공고게시일",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=288199",
-      "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
-      "isSample": false
     },
     {
       "id": "SH-289048",
@@ -442,36 +410,6 @@
       "isSample": false
     },
     {
-      "id": "SH-299825",
-      "title": "제48차 장기전세주택 입주자 모집공고(2025.8.14.) 당첨자 및 예비입주자 발표",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [],
-      "start": "2026-02-06",
-      "end": "2026-02-06",
-      "eventKind": "publication",
-      "dateSource": "서울주거포털 공고게시일",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=299825",
-      "memo": "세부유형: 장기전세주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
-      "isSample": false
-    },
-    {
-      "id": "SH-301011",
-      "title": "2025-2차 희망하우징(공공기숙사) 잔여세대 입주자 모집공고(2025. 11. 27.) 당첨자 및 예비자 발표",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [],
-      "start": "2026-02-26",
-      "end": "2026-02-26",
-      "eventKind": "publication",
-      "dateSource": "서울주거포털 공고게시일",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=301011",
-      "memo": "세부유형: 희망하우징. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
-      "isSample": false
-    },
-    {
       "id": "SH-301759",
       "title": "2026년 1차 장기미임대 매입임대주택 입주자모집공고(2026.02.27.)",
       "agency": "SH",
@@ -536,57 +474,6 @@
       "isSample": false
     },
     {
-      "id": "SH-302479",
-      "title": "2025년 미리내집 연계형 공공한옥 입주자 모집공고(2025. 12. 30.) 당첨자 및 예비자 발표",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [
-        "신혼부부"
-      ],
-      "start": "2026-04-02",
-      "end": "2026-04-02",
-      "eventKind": "publication",
-      "dateSource": "서울주거포털 공고게시일",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=302479",
-      "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
-      "isSample": false
-    },
-    {
-      "id": "SH-303274",
-      "title": "2026년 1차 청년안심주택 서류심사대상자 발표(2026.03.31.공고)",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [
-        "청년"
-      ],
-      "start": "2026-04-20",
-      "end": "2026-04-20",
-      "eventKind": "publication",
-      "dateSource": "서울주거포털 공고게시일",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=303274",
-      "memo": "세부유형: 청년안심주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
-      "isSample": false
-    },
-    {
-      "id": "SH-303238",
-      "title": "2025년 미리내집 연계형 공공한옥 입주자 모집공고(2025. 12. 30.) 예비 1차 당첨자 발표",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [
-        "신혼부부"
-      ],
-      "start": "2026-04-20",
-      "end": "2026-04-20",
-      "eventKind": "publication",
-      "dateSource": "서울주거포털 공고게시일",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=303238",
-      "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
-      "isSample": false
-    },
-    {
       "id": "SH-303480",
       "title": "제7차 장기전세주택2(미리내집) 입주자 모집 공고(2026.4.24)",
       "agency": "SH",
@@ -634,23 +521,6 @@
       "isSample": false
     },
     {
-      "id": "SH-303771",
-      "title": "2025년 미리내집 연계형 공공한옥 입주자 모집공고(2025. 12. 30.) 예비 2차 당첨자 발표",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [
-        "신혼부부"
-      ],
-      "start": "2026-05-04",
-      "end": "2026-05-04",
-      "eventKind": "publication",
-      "dateSource": "서울주거포털 공고게시일",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=303771",
-      "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
-      "isSample": false
-    },
-    {
       "id": "SH-303656",
       "title": "2026년 제1차 보증금지원형 장기안심주택 입주자 모집공고",
       "agency": "SH",
@@ -665,40 +535,6 @@
       "memo": "세부유형: 장기안심주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-05-11~2026-05-13.",
       "isSample": false,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=47&cp=5&supplyType=publicLease"
-    },
-    {
-      "id": "SH-304405",
-      "title": "2025년 3차 청년안심주택(2025.12.30.공고) 당첨자 및 예비자 발표",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [
-        "청년"
-      ],
-      "start": "2026-05-15",
-      "end": "2026-05-15",
-      "eventKind": "publication",
-      "dateSource": "서울주거포털 공고게시일",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=304405",
-      "memo": "세부유형: 청년안심주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
-      "isSample": false
-    },
-    {
-      "id": "SH-304349",
-      "title": "2025년 미리내집 연계형 공공한옥 입주자 모집공고(2025. 12. 30.) 예비 3차 당첨자 발표",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [
-        "신혼부부"
-      ],
-      "start": "2026-05-18",
-      "end": "2026-05-18",
-      "eventKind": "publication",
-      "dateSource": "서울주거포털 공고게시일",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=304349",
-      "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
-      "isSample": false
     },
     {
       "id": "SH-304106",
@@ -933,21 +769,6 @@
       "isSample": false
     },
     {
-      "id": "SH-308231",
-      "title": "2026-1차 희망하우징(공공기숙사) 잔여세대 입주자 모집공고(2026. 5. 11.) 당첨자 및 예비자 발표",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [],
-      "start": "2026-08-10",
-      "end": "2026-08-10",
-      "eventKind": "publication",
-      "dateSource": "서울주거포털 공고게시일",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=308231",
-      "memo": "세부유형: 희망하우징. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
-      "isSample": false
-    },
-    {
       "id": "SH-308167",
       "title": "(수정) 2026년 1~2인가구를 위한 도시형생활주택(건설형원룸) 잔여세대 입주자 모집공고(26. 8. 5.)",
       "agency": "SH",
@@ -1029,21 +850,6 @@
       "isSample": false
     },
     {
-      "id": "LH-35b523aaf3d3253bce",
-      "title": "[정정공고]서울번동3 행복주택 예비입주자 모집",
-      "agency": "LH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [],
-      "start": "2026-08-31",
-      "end": "2026-09-02",
-      "eventKind": "application",
-      "dateSource": "LH 공식 공급일정 접수기간",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020605&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-      "memo": "청약 접수기간 2026-08-31~2026-09-02 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
-      "isSample": false
-    },
-    {
       "id": "SH-309467",
       "title": "제51차 장기전세주택 입주자 모집공고(2026.08.31.공고)",
       "agency": "SH",
@@ -1075,6 +881,21 @@
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-08-31~2026-09-02.",
       "isSample": false,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=25&cp=3&supplyType=publicLease"
+    },
+    {
+      "id": "LH-35b523aaf3d3253bce",
+      "title": "[정정공고]서울번동3 행복주택 예비입주자 모집",
+      "agency": "LH",
+      "region": "서울",
+      "type": "공공임대",
+      "targets": [],
+      "start": "2026-08-31",
+      "end": "2026-09-02",
+      "eventKind": "application",
+      "dateSource": "LH 공식 공급일정 접수기간",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020605&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "memo": "청약 접수기간 2026-08-31~2026-09-02 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
     },
     {
       "id": "SH-308340",
@@ -5182,23 +5003,6 @@
       "isSample": false
     },
     {
-      "id": "SH-314827",
-      "title": "2026년 2차 청년안심주택(2026. 7. 31. 공고) 당첨자 및 예비자 발표",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [
-        "청년"
-      ],
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "eventKind": "publication",
-      "dateSource": "서울주거포털 공고게시일",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314827",
-      "memo": "세부유형: 청년안심주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
-      "isSample": false
-    },
-    {
       "applicationRounds": [
         {
           "label": "특별공급",
@@ -5343,6 +5147,40 @@
       "isSample": false
     },
     {
+      "id": "SH-314150",
+      "title": "자립준비청년 2026년 하반기 청년 매입임대주택 우선공급 입주자 모집공고(2026. 11. 30.)",
+      "agency": "SH",
+      "region": "서울",
+      "type": "공공임대",
+      "targets": [
+        "청년"
+      ],
+      "start": "2026-12-14",
+      "end": "2026-12-18",
+      "eventKind": "application",
+      "dateSource": "서울주거포털 SH 상세 접수기간",
+      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314150",
+      "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-12-14~2026-12-18.",
+      "isSample": false,
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=4&cp=1&supplyType=publicLease"
+    },
+    {
+      "id": "SH-313843",
+      "title": "2026년 제2차 보증금지원형 장기안심주택 입주자 모집공고",
+      "agency": "SH",
+      "region": "서울",
+      "type": "공공임대",
+      "targets": [],
+      "start": "2026-12-14",
+      "end": "2026-12-16",
+      "eventKind": "application",
+      "dateSource": "서울주거포털 SH 상세 접수기간",
+      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843",
+      "memo": "세부유형: 장기안심주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-12-14~2026-12-16.",
+      "isSample": false,
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=6&cp=1&supplyType=publicLease"
+    },
+    {
       "id": "LH-8befa6d6174e0b5703",
       "title": "서울가좌,휘경 행복주택 예비입주자 모집공고(2026.11.30)",
       "agency": "LH",
@@ -5477,40 +5315,6 @@
       "isSample": false
     },
     {
-      "id": "SH-314150",
-      "title": "자립준비청년 2026년 하반기 청년 매입임대주택 우선공급 입주자 모집공고(2026. 11. 30.)",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [
-        "청년"
-      ],
-      "start": "2026-12-14",
-      "end": "2026-12-18",
-      "eventKind": "application",
-      "dateSource": "서울주거포털 SH 상세 접수기간",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314150",
-      "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-12-14~2026-12-18.",
-      "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=4&cp=1&supplyType=publicLease"
-    },
-    {
-      "id": "SH-313843",
-      "title": "2026년 제2차 보증금지원형 장기안심주택 입주자 모집공고",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [],
-      "start": "2026-12-14",
-      "end": "2026-12-16",
-      "eventKind": "application",
-      "dateSource": "서울주거포털 SH 상세 접수기간",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843",
-      "memo": "세부유형: 장기안심주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-12-14~2026-12-16.",
-      "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=6&cp=1&supplyType=publicLease"
-    },
-    {
       "applicationRounds": [],
       "id": "APPLYHOME-APT-2026000621-2026000621",
       "title": "의정부법조타운지구 S1블록 공공분양주택",
@@ -5565,6 +5369,22 @@
       "isSample": false
     },
     {
+      "id": "SH-314144",
+      "title": "2026-2차 신내의료안심주택 잔여세대 입주자 모집공고(26. 11. 30.)",
+      "agency": "SH",
+      "region": "서울",
+      "type": "공공임대",
+      "targets": [],
+      "start": "2026-12-15",
+      "end": "2026-12-17",
+      "eventKind": "application",
+      "dateSource": "서울주거포털 SH 상세 접수기간",
+      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314144",
+      "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-12-15~2026-12-17.",
+      "isSample": false,
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=3&cp=1&supplyType=publicLease"
+    },
+    {
       "id": "LH-a2b341a73f1a8670d8",
       "title": "[정정공고]하남풍산3단지 국민임대 예비입주자 모집",
       "agency": "LH",
@@ -5597,22 +5417,6 @@
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
       "memo": "청약 접수기간 2026-12-15~2026-12-16 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
       "isSample": false
-    },
-    {
-      "id": "SH-314144",
-      "title": "2026-2차 신내의료안심주택 잔여세대 입주자 모집공고(26. 11. 30.)",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [],
-      "start": "2026-12-15",
-      "end": "2026-12-17",
-      "eventKind": "application",
-      "dateSource": "서울주거포털 SH 상세 접수기간",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314144",
-      "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-12-15~2026-12-17.",
-      "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=3&cp=1&supplyType=publicLease"
     },
     {
       "id": "LH-5f75815d0b7ebf5ec8",
@@ -5690,7 +5494,25 @@
       "isSample": false
     },
     {
-      "id": "LH-df3efb448e7bb0bba0",
+      "id": "SH-314821",
+      "title": "동작구 신혼부부(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
+      "agency": "SH",
+      "region": "서울",
+      "type": "공공임대",
+      "targets": [
+        "신혼부부"
+      ],
+      "start": "2026-12-21",
+      "end": "2027-01-04",
+      "eventKind": "application",
+      "dateSource": "서울주거포털 SH 상세 접수기간",
+      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314821",
+      "memo": "세부유형: 수요자맞춤형. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-12-21~2027-01-04.",
+      "isSample": false,
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=1&cp=1&supplyType=publicLease"
+    },
+    {
+      "id": "LH-f44b4216a1369ed518",
       "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
       "agency": "LH",
       "region": "경기",
@@ -5700,7 +5522,7 @@
       "end": "2026-12-23",
       "eventKind": "application",
       "dateSource": "LH 공식 공급일정 접수기간",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021224&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
       "memo": "청약 접수기간 2026-12-21~2026-12-23 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
       "isSample": false
     },
@@ -5801,22 +5623,19 @@
       "isSample": false
     },
     {
-      "id": "SH-314821",
-      "title": "동작구 신혼부부(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
-      "agency": "SH",
-      "region": "서울",
+      "id": "LH-df3efb448e7bb0bba0",
+      "title": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
+      "agency": "LH",
+      "region": "경기",
       "type": "공공임대",
-      "targets": [
-        "신혼부부"
-      ],
+      "targets": [],
       "start": "2026-12-21",
-      "end": "2027-01-04",
+      "end": "2026-12-23",
       "eventKind": "application",
-      "dateSource": "서울주거포털 SH 상세 접수기간",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314821",
-      "memo": "세부유형: 수요자맞춤형. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-12-21~2027-01-04.",
-      "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=1&cp=1&supplyType=publicLease"
+      "dateSource": "LH 공식 공급일정 접수기간",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+      "memo": "청약 접수기간 2026-12-21~2026-12-23 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
     },
     {
       "id": "LH-fec513fe84eac49fb0",
@@ -5831,6 +5650,24 @@
       "dateSource": "LH official detail application period",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021213&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "memo": "청약 접수기간 2026-12-23~2026-12-28 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
+      "id": "LH-d1e730bace2e138e80",
+      "title": "과천주암 C2블록 신혼희망타운 행복주택 입주자 모집공고",
+      "agency": "LH",
+      "region": "경기",
+      "type": "공공임대",
+      "targets": [
+        "신혼부부",
+        "일반공급"
+      ],
+      "start": "2026-12-28",
+      "end": "2026-12-30",
+      "eventKind": "application",
+      "dateSource": "LH 공식 공급일정 접수기간",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
+      "memo": "청약 접수기간 2026-12-28~2026-12-30 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
       "isSample": false
     }
   ],
