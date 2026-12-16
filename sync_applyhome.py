@@ -18,11 +18,17 @@ REGIONS=('서울','경기','인천')
 
 def get_rows(endpoint):
     rows=[]
-    for page in range(1,11):
+    for page in range(1,101):
         params={'serviceKey':KEY,'page':page,'perPage':100,'returnType':'JSON', 'cond[RCRIT_PBLANC_DE::GTE]':SINCE}
         url=BASE+endpoint+'?'+urllib.parse.urlencode(params)
         req=urllib.request.Request(url,headers={'User-Agent':'PersonalHousingCalendar/1.0'})
-        with urllib.request.urlopen(req,timeout=25) as r: data=json.load(r)
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(req,timeout=25) as r: data=json.load(r)
+                break
+            except OSError:
+                if attempt==2: raise
+                time.sleep(2**attempt)
         if not isinstance(data,dict) or not isinstance(data.get('data'),list):
             raise ValueError(f'예상하지 못한 응답: {str(data)[:250]}')
         chunk=data['data']
@@ -30,6 +36,8 @@ def get_rows(endpoint):
         rows.extend(chunk)
         if len(chunk)<100:break
         time.sleep(.15)
+    else:
+        raise RuntimeError('청약홈 페이지 상한 도달: 전체 수집 여부 확인 필요')
     return rows
 
 def date(x):
@@ -107,6 +115,11 @@ if lh_path.exists():
     lh_data=json.loads(lh_path.read_text(encoding='utf-8'))
     for n in lh_data.get('entries',[]):
         if isinstance(n,dict) and n.get('agency')=='LH' and n.get('id'):
+            notices[n['id']]=n
+# Preserve SH independently of the Applyhome collection.
+if existing_path.exists():
+    for n in json.loads(existing_path.read_text(encoding='utf-8')).get('entries',[]):
+        if n.get('agency')=='SH' or (n.get('agency')=='LH' and not lh_path.exists()):
             notices[n['id']]=n
 out={'schemaVersion':1,'exportedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),
      'entries':sorted(notices.values(),key=lambda x:x['start']),'favorites':[]}
