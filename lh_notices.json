@@ -16,6 +16,21 @@
       "isSample": false
     },
     {
+      "id": "LH-12d0feb87365e8793a",
+      "title": "[정정공고]의정부송산3단지 공임50년 예비입주자 표준모집공고문 (당첨자발표일 수정)",
+      "agency": "LH",
+      "region": "경기",
+      "type": "공공임대",
+      "targets": [],
+      "start": "2026-09-30",
+      "end": "2026-09-30",
+      "eventKind": "application",
+      "dateSource": "LH 공식 공급일정 접수기간",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021230&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "memo": "청약 접수기간 2026-09-30~2026-09-30 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
       "id": "LH-1e0fc58ada95a7fd02",
       "title": "[정정공고][경기남부] 든든전세 매입임대주택 예비입주자 모집공고(비분양전환)",
       "agency": "LH",
@@ -1070,6 +1085,23 @@
       "isSample": false
     },
     {
+      "id": "LH-3d73d3a24569d0f641",
+      "title": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
+      "agency": "LH",
+      "region": "서울",
+      "type": "공공임대",
+      "targets": [
+        "청년"
+      ],
+      "start": "2026-12-14",
+      "end": "2026-12-16",
+      "eventKind": "application",
+      "dateSource": "LH official detail application period",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "memo": "청약 접수기간 2026-12-14~2026-12-16 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
       "id": "LH-76c11d7e78bcb8fa54",
       "title": "[서울지역본부] 26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
       "agency": "LH",
@@ -1104,20 +1136,20 @@
       "isSample": false
     },
     {
-      "id": "LH-3d73d3a24569d0f641",
-      "title": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
+      "id": "LH-a8f7e1344de9eb4ae7",
+      "title": "[정정공고]의정부법조타운 S1블록 공공분양주택 입주자모집공고",
       "agency": "LH",
-      "region": "서울",
-      "type": "공공임대",
+      "region": "경기",
+      "type": "공공분양",
       "targets": [
-        "청년"
+        "일반공급"
       ],
       "start": "2026-12-14",
-      "end": "2026-12-16",
-      "eventKind": "application",
-      "dateSource": "LH official detail application period",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "memo": "청약 접수기간 2026-12-14~2026-12-16 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "end": "2026-12-14",
+      "eventKind": "publication",
+      "dateSource": "LH announcement date",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
       "isSample": false
     },
     {
@@ -1134,23 +1166,6 @@
       "eventKind": "publication",
       "dateSource": "LH announcement date",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
-      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
-      "isSample": false
-    },
-    {
-      "id": "LH-a8f7e1344de9eb4ae7",
-      "title": "[정정공고]의정부법조타운 S1블록 공공분양주택 입주자모집공고",
-      "agency": "LH",
-      "region": "경기",
-      "type": "공공분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-12-14",
-      "end": "2026-12-14",
-      "eventKind": "publication",
-      "dateSource": "LH announcement date",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
       "isSample": false
     },
@@ -1218,6 +1233,23 @@
       "dateSource": "LH official detail application period",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
       "memo": "청약 접수기간 2026-12-16~2026-12-22 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
+      "id": "LH-61d5c829c463a9fa34",
+      "title": "수원당수 B-3블록 공공분양주택 입주자모집공고",
+      "agency": "LH",
+      "region": "경기",
+      "type": "공공분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "eventKind": "publication",
+      "dateSource": "LH announcement date",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061235&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
       "isSample": false
     },
     {

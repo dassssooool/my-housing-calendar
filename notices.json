@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-17T21:43:31.519896+00:00",
+  "exportedAt": "2026-12-18T21:31:13.442213+00:00",
   "entries": [
     {
       "id": "SH-282546",
@@ -1021,60 +1021,6 @@
     },
     {
       "applicationRounds": [],
-      "id": "APPLYHOME-잔여세대-2026910237-2026910237",
-      "title": "제일풍경채 검단Ⅳ",
-      "agency": "청약홈",
-      "region": "인천",
-      "type": "민간분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-14",
-      "end": "2026-09-14",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://www.jeil-gd4.co.kr",
-      "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-09-08. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "applicationRounds": [],
-      "id": "APPLYHOME-잔여세대-2026910235-2026910235",
-      "title": "청계 노르웨이숲(12차)",
-      "agency": "청약홈",
-      "region": "서울",
-      "type": "민간분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-14",
-      "end": "2026-09-14",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://청계노르웨이숲.com",
-      "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-09-08. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "applicationRounds": [],
-      "id": "APPLYHOME-잔여세대-2026910233-2026910233",
-      "title": "드파인 아르티아(2차)",
-      "agency": "청약홈",
-      "region": "서울",
-      "type": "민간분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-14",
-      "end": "2026-09-14",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://altia.skdefine.com",
-      "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-09-08. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910242-2026910242",
       "title": "더샵 송도마리나베이(조합원 자격상실세대 3회차)",
       "agency": "청약홈",
@@ -1562,6 +1508,21 @@
       "dateSource": "청약홈 API 접수기간",
       "detailUrl": "https://광명시티프라디움.com",
       "memo": "청약홈 API · APT · 모집공고일 2026-09-18. 대상별 공급자격은 반드시 원문 확인.",
+      "isSample": false
+    },
+    {
+      "id": "LH-12d0feb87365e8793a",
+      "title": "[정정공고]의정부송산3단지 공임50년 예비입주자 표준모집공고문 (당첨자발표일 수정)",
+      "agency": "LH",
+      "region": "경기",
+      "type": "공공임대",
+      "targets": [],
+      "start": "2026-09-30",
+      "end": "2026-09-30",
+      "eventKind": "application",
+      "dateSource": "LH 공식 공급일정 접수기간",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021230&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "memo": "청약 접수기간 2026-09-30~2026-09-30 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
       "isSample": false
     },
     {
@@ -5181,6 +5142,23 @@
       "isSample": false
     },
     {
+      "id": "LH-3d73d3a24569d0f641",
+      "title": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
+      "agency": "LH",
+      "region": "서울",
+      "type": "공공임대",
+      "targets": [
+        "청년"
+      ],
+      "start": "2026-12-14",
+      "end": "2026-12-16",
+      "eventKind": "application",
+      "dateSource": "LH official detail application period",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+      "memo": "청약 접수기간 2026-12-14~2026-12-16 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
       "id": "LH-76c11d7e78bcb8fa54",
       "title": "[서울지역본부] 26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
       "agency": "LH",
@@ -5215,20 +5193,20 @@
       "isSample": false
     },
     {
-      "id": "LH-3d73d3a24569d0f641",
-      "title": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
+      "id": "LH-a8f7e1344de9eb4ae7",
+      "title": "[정정공고]의정부법조타운 S1블록 공공분양주택 입주자모집공고",
       "agency": "LH",
-      "region": "서울",
-      "type": "공공임대",
+      "region": "경기",
+      "type": "공공분양",
       "targets": [
-        "청년"
+        "일반공급"
       ],
       "start": "2026-12-14",
-      "end": "2026-12-16",
-      "eventKind": "application",
-      "dateSource": "LH official detail application period",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "memo": "청약 접수기간 2026-12-14~2026-12-16 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "end": "2026-12-14",
+      "eventKind": "publication",
+      "dateSource": "LH announcement date",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
       "isSample": false
     },
     {
@@ -5245,23 +5223,6 @@
       "eventKind": "publication",
       "dateSource": "LH announcement date",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
-      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
-      "isSample": false
-    },
-    {
-      "id": "LH-a8f7e1344de9eb4ae7",
-      "title": "[정정공고]의정부법조타운 S1블록 공공분양주택 입주자모집공고",
-      "agency": "LH",
-      "region": "경기",
-      "type": "공공분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-12-14",
-      "end": "2026-12-14",
-      "eventKind": "publication",
-      "dateSource": "LH announcement date",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
       "isSample": false
     },
@@ -5399,6 +5360,23 @@
       "dateSource": "LH official detail application period",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
       "memo": "청약 접수기간 2026-12-16~2026-12-22 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
+      "id": "LH-61d5c829c463a9fa34",
+      "title": "수원당수 B-3블록 공공분양주택 입주자모집공고",
+      "agency": "LH",
+      "region": "경기",
+      "type": "공공분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "eventKind": "publication",
+      "dateSource": "LH announcement date",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061235&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
       "isSample": false
     },
     {
@@ -5678,6 +5656,24 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
+      "id": "APPLYHOME-잔여세대-2026910323-2026910323",
+      "title": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
+      "agency": "청약홈",
+      "region": "경기",
+      "type": "민간분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-23",
+      "end": "2026-12-23",
+      "eventKind": "application",
+      "dateSource": "청약홈 API 접수기간",
+      "detailUrl": "https://blog.naver.com/kkvista",
+      "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-12-18. 대상별 공급자격은 반드시 원문 확인.",
+      "isSample": false
+    },
+    {
       "id": "LH-fec513fe84eac49fb0",
       "title": "장애인 자립특화형 주택 여기가 입주자 모집공고(경기도 김포시)",
       "agency": "LH",
@@ -5690,6 +5686,96 @@
       "dateSource": "LH official detail application period",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021213&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "memo": "청약 접수기간 2026-12-23~2026-12-28 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
+      "applicationRounds": [],
+      "id": "APPLYHOME-APT-2026000648-2026000648",
+      "title": "수원당수지구 B-3블록 공공분양주택",
+      "agency": "청약홈",
+      "region": "경기",
+      "type": "공공분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-28",
+      "end": "2026-12-30",
+      "eventKind": "application",
+      "dateSource": "청약홈 API 접수기간",
+      "detailUrl": "https://apply.lh.or.kr",
+      "memo": "청약홈 API · APT · 모집공고일 2026-12-18. 대상별 공급자격은 반드시 원문 확인.",
+      "isSample": false
+    },
+    {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-12-28",
+          "end": "2026-12-28"
+        }
+      ],
+      "id": "APPLYHOME-APT-2026000642-2026000642",
+      "title": "지웰 엘리움 양주 덕계역(2회차)",
+      "agency": "청약홈",
+      "region": "경기",
+      "type": "민간분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-28",
+      "end": "2026-12-30",
+      "eventKind": "application",
+      "dateSource": "청약홈 API 접수기간",
+      "detailUrl": "https://sales.g-well.co.kr/yjdg/",
+      "memo": "청약홈 API · APT · 모집공고일 2026-12-18. 대상별 공급자격은 반드시 원문 확인.",
+      "isSample": false
+    },
+    {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-12-28",
+          "end": "2026-12-28"
+        }
+      ],
+      "id": "APPLYHOME-APT-2026000628-2026000628",
+      "title": "영종에테르자이르네",
+      "agency": "청약홈",
+      "region": "인천",
+      "type": "민간분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-28",
+      "end": "2026-12-30",
+      "eventKind": "application",
+      "dateSource": "청약홈 API 접수기간",
+      "detailUrl": "https://영종에테르자이르네.com",
+      "memo": "청약홈 API · APT · 모집공고일 2026-12-18. 대상별 공급자격은 반드시 원문 확인.",
+      "isSample": false
+    },
+    {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-12-28",
+          "end": "2026-12-28"
+        }
+      ],
+      "id": "APPLYHOME-APT-2026000616-2026000616",
+      "title": "검단 서해그랑블 라비에",
+      "agency": "청약홈",
+      "region": "인천",
+      "type": "민간분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-28",
+      "end": "2026-12-30",
+      "eventKind": "application",
+      "dateSource": "청약홈 API 접수기간",
+      "detailUrl": "https://www.검단서해그랑블라비에.com",
+      "memo": "청약홈 API · APT · 모집공고일 2026-12-18. 대상별 공급자격은 반드시 원문 확인.",
       "isSample": false
     },
     {
