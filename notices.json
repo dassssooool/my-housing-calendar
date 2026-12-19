@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-18T21:31:13.442213+00:00",
+  "exportedAt": "2026-12-19T20:49:39.007292+00:00",
   "entries": [
     {
       "id": "SH-282546",
@@ -949,78 +949,6 @@
     },
     {
       "applicationRounds": [],
-      "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950081-2026950081",
-      "title": "테라스99 동탄",
-      "agency": "청약홈",
-      "region": "경기",
-      "type": "민간임대",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-14",
-      "end": "2026-09-15",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://terrace99.co.kr",
-      "memo": "청약홈 API · 오피스텔·도시형·민간임대 · 모집공고일 2026-09-09. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "applicationRounds": [],
-      "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950080-2026950080",
-      "title": "힐스테이트 송파더그리드",
-      "agency": "청약홈",
-      "region": "서울",
-      "type": "민간임대",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-14",
-      "end": "2026-09-14",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://힐스테이트송파더그리드.com",
-      "memo": "청약홈 API · 오피스텔·도시형·민간임대 · 모집공고일 2026-09-09. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "applicationRounds": [],
-      "id": "APPLYHOME-잔여세대-2026910232-2026910232",
-      "title": "역북 서희스타힐스 프라임시티(조합원 취소분)",
-      "agency": "청약홈",
-      "region": "경기",
-      "type": "민간분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-14",
-      "end": "2026-09-14",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "http://www.역북프라임시티.com",
-      "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-09-09. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "applicationRounds": [],
-      "id": "APPLYHOME-잔여세대-2026910227-2026910227",
-      "title": "한강 푸르지오 리버프론트",
-      "agency": "청약홈",
-      "region": "경기",
-      "type": "민간분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-14",
-      "end": "2026-09-14",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://prugio-riverfront.com/",
-      "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-09-09. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910242-2026910242",
       "title": "더샵 송도마리나베이(조합원 자격상실세대 3회차)",
       "agency": "청약홈",
@@ -1173,48 +1101,6 @@
       "dateSource": "청약홈 API 접수기간",
       "detailUrl": "http://중동역다채로움더원.com",
       "memo": "청약홈 API · APT · 모집공고일 2026-09-10. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "applicationRounds": [
-        {
-          "label": "특별공급",
-          "start": "2026-09-21",
-          "end": "2026-09-21"
-        }
-      ],
-      "id": "APPLYHOME-APT-2026000431-2026000431",
-      "title": "오남역 서희스타힐스 여의재 3단지 (조합원 취소분)",
-      "agency": "청약홈",
-      "region": "경기",
-      "type": "민간분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-21",
-      "end": "2026-09-23",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://www.오남역서희스타힐스여의재.com",
-      "memo": "청약홈 API · APT · 모집공고일 2026-09-09. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "applicationRounds": [],
-      "id": "APPLYHOME-오피스텔·도시형·민간임대-2026950082-2026950082",
-      "title": "신대방역 더하이브퍼스트",
-      "agency": "청약홈",
-      "region": "서울",
-      "type": "민간임대",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-21",
-      "end": "2026-09-23",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://www.thehive-first.com",
-      "memo": "청약홈 API · 오피스텔·도시형·민간임대 · 모집공고일 2026-09-09. 대상별 공급자격은 반드시 원문 확인.",
       "isSample": false
     },
     {
@@ -2036,21 +1922,6 @@
       "isSample": false
     },
     {
-      "id": "LH-1e0fc58ada95a7fd02",
-      "title": "[정정공고][경기남부] 든든전세 매입임대주택 예비입주자 모집공고(비분양전환)",
-      "agency": "LH",
-      "region": "경기",
-      "type": "공공임대",
-      "targets": [],
-      "start": "2026-10-21",
-      "end": "2026-10-23",
-      "eventKind": "application",
-      "dateSource": "LH official detail application period",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020927&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "memo": "청약 접수기간 2026-10-21~2026-10-23 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
-      "isSample": false
-    },
-    {
       "id": "LH-e418d8354165218d4a",
       "title": "구리갈매 S1블록 10년공공임대주택 예비입주자 모집공고",
       "agency": "LH",
@@ -2698,21 +2569,6 @@
       "dateSource": "청약홈 API 접수기간",
       "detailUrl": "https://www.lynn.co.kr",
       "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-10-26. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "id": "LH-b30fa03ee275eadb59",
-      "title": "인천부평(도시재생뉴딜) 행복주택 입주자 최초 모집",
-      "agency": "LH",
-      "region": "인천",
-      "type": "공공임대",
-      "targets": [],
-      "start": "2026-11-02",
-      "end": "2026-11-04",
-      "eventKind": "application",
-      "dateSource": "LH 공식 공급일정 접수기간",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020925&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-      "memo": "청약 접수기간 2026-11-02~2026-11-04 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
       "isSample": false
     },
     {
@@ -3549,21 +3405,6 @@
       "isSample": false
     },
     {
-      "id": "LH-bbfebea08d32aeab2f",
-      "title": "파주운정A20BL(산내2) 10년 공공임대주택리츠 예비입주자모집(무순위)",
-      "agency": "LH",
-      "region": "경기",
-      "type": "공공임대",
-      "targets": [],
-      "start": "2026-11-16",
-      "end": "2026-11-16",
-      "eventKind": "publication",
-      "dateSource": "LH announcement date",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061210&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
-      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 공공임대",
-      "isSample": false
-    },
-    {
       "id": "LH-aaeaa252d8fe479e04",
       "title": "파주운정A4BL(별하람3) 10년 공공임대주택리츠 예비입주자 모집(무순위)",
       "agency": "LH",
@@ -3575,6 +3416,21 @@
       "eventKind": "publication",
       "dateSource": "LH announcement date",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061212&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
+      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 공공임대",
+      "isSample": false
+    },
+    {
+      "id": "LH-bbfebea08d32aeab2f",
+      "title": "파주운정A20BL(산내2) 10년 공공임대주택리츠 예비입주자모집(무순위)",
+      "agency": "LH",
+      "region": "경기",
+      "type": "공공임대",
+      "targets": [],
+      "start": "2026-11-16",
+      "end": "2026-11-16",
+      "eventKind": "publication",
+      "dateSource": "LH announcement date",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061210&ccrCnntSysDsCd=02&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 공공임대",
       "isSample": false
     },
