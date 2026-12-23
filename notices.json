@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-22T22:43:11.144171+00:00",
+  "exportedAt": "2026-12-23T22:30:55.219266+00:00",
   "entries": [
     {
       "id": "SH-282546",
@@ -48,7 +48,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=282650",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-01-20~2025-01-22.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=91&cp=9&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=93&cp=9&supplyType=publicLease"
     },
     {
       "id": "SH-285742",
@@ -79,7 +79,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=287466",
       "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-05-07~2025-05-09.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=86&cp=8&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=88&cp=9&supplyType=publicLease"
     },
     {
       "id": "SH-289048",
@@ -97,7 +97,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=289048",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-06-16~2025-06-20.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=84&cp=8&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=86&cp=8&supplyType=publicLease"
     },
     {
       "id": "SH-290172",
@@ -113,7 +113,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=290172",
       "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-07-11~2025-07-15.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=83&cp=8&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=85&cp=8&supplyType=publicLease"
     },
     {
       "id": "SH-290219",
@@ -131,7 +131,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=290219",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-07-21~2025-07-23.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=82&cp=8&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=84&cp=8&supplyType=publicLease"
     },
     {
       "id": "SH-292305",
@@ -162,7 +162,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=292541",
       "memo": "세부유형: 국민공공임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-09-03~2025-09-05.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=80&cp=8&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=82&cp=8&supplyType=publicLease"
     },
     {
       "id": "SH-293061",
@@ -225,7 +225,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=296645",
       "memo": "세부유형: 희망하우징. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-12-08~2025-12-10.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=76&cp=7&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=78&cp=8&supplyType=publicLease"
     },
     {
       "id": "SH-297335",
@@ -258,7 +258,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=296598",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-12-15~2025-12-19.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=75&cp=7&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=77&cp=7&supplyType=publicLease"
     },
     {
       "id": "SH-296501",
@@ -274,7 +274,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=296501",
       "memo": "세부유형: 장기안심주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-12-29~2025-12-31.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=73&cp=7&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=75&cp=7&supplyType=publicLease"
     },
     {
       "id": "SH-299476",
@@ -309,7 +309,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=304699",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-01-12~2026-01-14.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=72&cp=7&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=74&cp=7&supplyType=publicLease"
     },
     {
       "id": "SH-299475",
@@ -327,7 +327,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=299475",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-01-15~2026-01-16.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=71&cp=7&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=73&cp=7&supplyType=publicLease"
     },
     {
       "id": "SH-298109",
@@ -343,7 +343,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=298109",
       "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-01-16~2026-01-20.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=67&cp=7&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=69&cp=7&supplyType=publicLease"
     },
     {
       "id": "SH-299479",
@@ -361,7 +361,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=299479",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-01-21~2026-01-23.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=69&cp=7&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=71&cp=7&supplyType=publicLease"
     },
     {
       "id": "SH-299109",
@@ -377,7 +377,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=299109",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-01-26~2026-01-28.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=66&cp=7&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=68&cp=7&supplyType=publicLease"
     },
     {
       "id": "SH-299904",
@@ -534,7 +534,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=303656",
       "memo": "세부유형: 장기안심주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-05-11~2026-05-13.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=49&cp=5&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=51&cp=5&supplyType=publicLease"
     },
     {
       "id": "SH-304106",
@@ -550,7 +550,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=304106",
       "memo": "세부유형: 희망하우징. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-05-26~2026-05-28.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=47&cp=5&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=49&cp=5&supplyType=publicLease"
     },
     {
       "id": "SH-305517",
@@ -568,7 +568,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=305517",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-06-01~2026-06-19.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=46&cp=5&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=48&cp=5&supplyType=publicLease"
     },
     {
       "id": "SH-304925",
@@ -584,7 +584,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=304925",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-06-09~2026-06-11.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=41&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=43&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-305240",
@@ -602,7 +602,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=305240",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-06-15~2026-06-19.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=42&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=44&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-304864",
@@ -618,7 +618,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=304864",
       "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-06-15~2026-06-17.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=43&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=45&cp=5&supplyType=publicLease"
     },
     {
       "id": "SH-306065",
@@ -636,7 +636,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=306065",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-07-06~2026-07-08.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=38&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=40&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-306011",
@@ -652,7 +652,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=306011",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-07-06~2026-07-08.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=39&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=41&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-306205",
@@ -668,7 +668,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=306205",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-07-09~2026-07-10.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=34&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=36&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-306066",
@@ -684,7 +684,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=306066",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-07-09~2026-07-10.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=37&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=39&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-306218",
@@ -702,7 +702,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=306218",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-07-13~2026-07-15.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=35&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=37&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-306214",
@@ -720,7 +720,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=306214",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-07-13~2026-07-15.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=36&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=38&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-306722",
@@ -736,7 +736,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=306722",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-07-20~2026-07-21.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=33&cp=4&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=35&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-308394",
@@ -767,7 +767,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=308167",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-08-13~2026-08-14.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=31&cp=3&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=33&cp=3&supplyType=publicLease"
     },
     {
       "id": "SH-308123",
@@ -783,7 +783,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=308123",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-08-13~2026-08-14.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=32&cp=3&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=34&cp=4&supplyType=publicLease"
     },
     {
       "id": "SH-308944",
@@ -865,7 +865,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=308644",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-08-31~2026-09-02.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=28&cp=3&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=30&cp=3&supplyType=publicLease"
     },
     {
       "id": "LH-35b523aaf3d3253bce",
@@ -896,7 +896,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=308340",
       "memo": "세부유형: 국민공공임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-09-01~2026-09-03.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=27&cp=3&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=29&cp=3&supplyType=publicLease"
     },
     {
       "id": "SH-308971",
@@ -914,7 +914,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=308971",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-09-03~2026-09-04.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=24&cp=3&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=26&cp=3&supplyType=publicLease"
     },
     {
       "id": "SH-310041",
@@ -945,7 +945,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=309337",
       "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-09-09~2026-09-11.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=22&cp=2&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=24&cp=3&supplyType=publicLease"
     },
     {
       "applicationRounds": [],
@@ -1214,7 +1214,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=310107",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-09-28~2026-09-30.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=21&cp=2&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=23&cp=2&supplyType=publicLease"
     },
     {
       "applicationRounds": [
@@ -1269,7 +1269,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=310258",
       "memo": "세부유형: 희망하우징. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-10-01~2026-10-02.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=17&cp=2&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=19&cp=2&supplyType=publicLease"
     },
     {
       "id": "SH-310673",
@@ -1285,7 +1285,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=310673",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-10-02~2026-10-06.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=16&cp=2&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=18&cp=2&supplyType=publicLease"
     },
     {
       "applicationRounds": [],
@@ -1558,7 +1558,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=310650",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-10-13~2026-10-15.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=14&cp=2&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=16&cp=2&supplyType=publicLease"
     },
     {
       "id": "SH-310653",
@@ -1576,7 +1576,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=310653",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-10-13~2026-10-15.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=15&cp=2&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=17&cp=2&supplyType=publicLease"
     },
     {
       "applicationRounds": [
@@ -1763,41 +1763,6 @@
       "dateSource": "청약홈 API 접수기간",
       "detailUrl": "http://efete-eungye.com/",
       "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-10-15. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "id": "LH-5e6003c8490198dc30",
-      "title": "시흥거모 S-1블록 공공분양주택 입주자모집공고",
-      "agency": "LH",
-      "region": "경기",
-      "type": "공공분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-10-23",
-      "end": "2026-10-23",
-      "eventKind": "publication",
-      "dateSource": "LH announcement date",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061186&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
-      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
-      "isSample": false
-    },
-    {
-      "id": "LH-006d8f5312a015b4be",
-      "title": "시흥하중 A1블록 신혼희망타운(공공분양) 잔여세대 추가입주자모집공고",
-      "agency": "LH",
-      "region": "경기",
-      "type": "공공분양",
-      "targets": [
-        "신혼부부",
-        "일반공급"
-      ],
-      "start": "2026-10-23",
-      "end": "2026-10-23",
-      "eventKind": "publication",
-      "dateSource": "LH announcement date",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061165&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
-      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 공공분양(신혼희망)",
       "isSample": false
     },
     {
@@ -2785,7 +2750,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=312339",
       "memo": "세부유형: 희망하우징. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-11-09~2026-11-11.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=11&cp=2&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=13&cp=2&supplyType=publicLease"
     },
     {
       "applicationRounds": [],
@@ -4740,7 +4705,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314150",
       "memo": "세부유형: 매입임대주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-12-14~2026-12-18.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=7&cp=1&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=9&cp=1&supplyType=publicLease"
     },
     {
       "id": "SH-313843",
@@ -4756,7 +4721,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843",
       "memo": "세부유형: 장기안심주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-12-14~2026-12-16.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=9&cp=1&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=11&cp=1&supplyType=publicLease"
     },
     {
       "id": "LH-8befa6d6174e0b5703",
@@ -4842,23 +4807,6 @@
       "isSample": false
     },
     {
-      "id": "LH-db6381abb83c5b6d47",
-      "title": "[정정공고]의정부법조타운 S3블록 공공분양주택 입주자모집공고",
-      "agency": "LH",
-      "region": "경기",
-      "type": "공공분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-12-14",
-      "end": "2026-12-14",
-      "eventKind": "publication",
-      "dateSource": "LH announcement date",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
-      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
-      "isSample": false
-    },
-    {
       "id": "LH-a8f7e1344de9eb4ae7",
       "title": "[정정공고]의정부법조타운 S1블록 공공분양주택 입주자모집공고",
       "agency": "LH",
@@ -4872,6 +4820,23 @@
       "eventKind": "publication",
       "dateSource": "LH announcement date",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
+      "isSample": false
+    },
+    {
+      "id": "LH-db6381abb83c5b6d47",
+      "title": "[정정공고]의정부법조타운 S3블록 공공분양주택 입주자모집공고",
+      "agency": "LH",
+      "region": "경기",
+      "type": "공공분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "eventKind": "publication",
+      "dateSource": "LH announcement date",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
       "isSample": false
     },
@@ -4960,7 +4925,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314144",
       "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-12-15~2026-12-17.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=6&cp=1&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=8&cp=1&supplyType=publicLease"
     },
     {
       "id": "LH-a2b341a73f1a8670d8",
@@ -5136,7 +5101,7 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314821",
       "memo": "세부유형: 수요자맞춤형. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-12-21~2027-01-04.",
       "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=4&cp=1&supplyType=publicLease"
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=6&cp=1&supplyType=publicLease"
     },
     {
       "id": "LH-f44b4216a1369ed518",
@@ -5225,11 +5190,11 @@
       "type": "공공임대",
       "targets": [],
       "start": "2026-12-21",
-      "end": "2026-12-23",
+      "end": "2026-12-22",
       "eventKind": "application",
       "dateSource": "LH official detail application period",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021105&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "memo": "청약 접수기간 2026-12-21~2026-12-23 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "memo": "청약 접수기간 2026-12-21~2026-12-22 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
       "isSample": false
     },
     {
@@ -5242,11 +5207,11 @@
         "일반공급"
       ],
       "start": "2026-12-21",
-      "end": "2026-12-23",
+      "end": "2026-12-22",
       "eventKind": "application",
       "dateSource": "LH official detail application period",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021086&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-      "memo": "청약 접수기간 2026-12-21~2026-12-23 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "memo": "청약 접수기간 2026-12-21~2026-12-22 (LH official detail application period). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
       "isSample": false
     },
     {
@@ -5477,6 +5442,48 @@
       "isSample": false
     },
     {
+      "applicationRounds": [
+        {
+          "label": "특별공급",
+          "start": "2026-12-28",
+          "end": "2026-12-28"
+        }
+      ],
+      "id": "APPLYHOME-잔여세대-2026930052-2026930052",
+      "title": "평택지제역자이",
+      "agency": "청약홈",
+      "region": "경기",
+      "type": "민간분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "eventKind": "application",
+      "dateSource": "청약홈 API 접수기간",
+      "detailUrl": "",
+      "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-12-23. 대상별 공급자격은 반드시 원문 확인.",
+      "isSample": false
+    },
+    {
+      "applicationRounds": [],
+      "id": "APPLYHOME-잔여세대-2026910327-2026910327",
+      "title": "해링턴 플레이스 문래",
+      "agency": "청약홈",
+      "region": "서울",
+      "type": "민간분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "eventKind": "application",
+      "dateSource": "청약홈 API 접수기간",
+      "detailUrl": "https://www.해링턴플레이스문래.com",
+      "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-12-23. 대상별 공급자격은 반드시 원문 확인.",
+      "isSample": false
+    },
+    {
       "applicationRounds": [],
       "id": "APPLYHOME-잔여세대-2026910326-2026910326",
       "title": "아르뮤제자이",
@@ -5537,6 +5544,24 @@
       "isSample": false
     },
     {
+      "applicationRounds": [],
+      "id": "APPLYHOME-APT-2026000651-2026000651",
+      "title": "영등포자이 디그니티(조합원 취소분)",
+      "agency": "청약홈",
+      "region": "서울",
+      "type": "민간분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2027-01-04",
+      "end": "2027-01-06",
+      "eventKind": "application",
+      "dateSource": "청약홈 API 접수기간",
+      "detailUrl": "https://xi.co.kr/ydp",
+      "memo": "청약홈 API · APT · 모집공고일 2026-12-23. 대상별 공급자격은 반드시 원문 확인.",
+      "isSample": false
+    },
+    {
       "id": "LH-0f0eef647b38fa6e37",
       "title": "서울공릉, 서울양원S1BL 행복주택 예비입주자 모집공고",
       "agency": "LH",
@@ -5568,6 +5593,40 @@
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021143&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
       "memo": "청약 접수기간 2027-01-04~2027-01-06 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
       "isSample": false
+    },
+    {
+      "id": "LH-32015cd570354b8f55",
+      "title": "수원당수 A-5블록 신혼희망타운 행복주택 예비입주자 모집공고",
+      "agency": "LH",
+      "region": "경기",
+      "type": "공공임대",
+      "targets": [
+        "신혼부부",
+        "일반공급"
+      ],
+      "start": "2027-01-05",
+      "end": "2027-01-07",
+      "eventKind": "application",
+      "dateSource": "LH 공식 공급일정 접수기간",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
+      "memo": "청약 접수기간 2027-01-05~2027-01-07 (LH 공식 공급일정 접수기간). 접수 시간과 신청 자격은 LH 공식 공고문에서 확인하세요.",
+      "isSample": false
+    },
+    {
+      "id": "SH-315316",
+      "title": "2026년 3차 행복주택 입주자 모집공고(2026.12.23. 공고)",
+      "agency": "SH",
+      "region": "서울",
+      "type": "공공임대",
+      "targets": [],
+      "start": "2027-01-11",
+      "end": "2027-01-13",
+      "eventKind": "application",
+      "dateSource": "서울주거포털 SH 상세 접수기간",
+      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315316",
+      "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2027-01-11~2027-01-13.",
+      "isSample": false,
+      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=2&cp=1&supplyType=publicLease"
     }
   ],
   "favorites": []
