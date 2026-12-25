@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-24T22:26:58.147437+00:00",
+  "exportedAt": "2026-12-25T22:23:36.314717+00:00",
   "entries": [
     {
       "id": "SH-282546",
@@ -1041,24 +1041,6 @@
       "dateSource": "청약홈 API 접수기간",
       "detailUrl": "https://xi.co.kr/csh",
       "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-09-17. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "applicationRounds": [],
-      "id": "APPLYHOME-잔여세대-2026910244-2026910244",
-      "title": "더 리치먼드 미아(3차)",
-      "agency": "청약홈",
-      "region": "서울",
-      "type": "민간분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-22",
-      "end": "2026-09-22",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://www.더리치먼드미아.com",
-      "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-09-15. 대상별 공급자격은 반드시 원문 확인.",
       "isSample": false
     },
     {
@@ -4807,23 +4789,6 @@
       "isSample": false
     },
     {
-      "id": "LH-a8f7e1344de9eb4ae7",
-      "title": "[정정공고]의정부법조타운 S1블록 공공분양주택 입주자모집공고",
-      "agency": "LH",
-      "region": "경기",
-      "type": "공공분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-12-14",
-      "end": "2026-12-14",
-      "eventKind": "publication",
-      "dateSource": "LH announcement date",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
-      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
-      "isSample": false
-    },
-    {
       "id": "LH-db6381abb83c5b6d47",
       "title": "[정정공고]의정부법조타운 S3블록 공공분양주택 입주자모집공고",
       "agency": "LH",
@@ -4837,6 +4802,23 @@
       "eventKind": "publication",
       "dateSource": "LH announcement date",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
+      "isSample": false
+    },
+    {
+      "id": "LH-a8f7e1344de9eb4ae7",
+      "title": "[정정공고]의정부법조타운 S1블록 공공분양주택 입주자모집공고",
+      "agency": "LH",
+      "region": "경기",
+      "type": "공공분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "eventKind": "publication",
+      "dateSource": "LH announcement date",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
       "isSample": false
     },
