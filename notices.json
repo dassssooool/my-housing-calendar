@@ -1,22 +1,7 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-12-25T22:23:36.314717+00:00",
+  "exportedAt": "2026-12-26T21:19:19.118888+00:00",
   "entries": [
-    {
-      "id": "SH-282546",
-      "title": "제46차 장기전세주택 입주자 모집공고 (2024.12.26. 공고)",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [],
-      "start": "2024-12-26",
-      "end": "2024-12-26",
-      "eventKind": "publication",
-      "dateSource": "서울주거포털 공고게시일",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=282546",
-      "memo": "세부유형: 장기전세주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
-      "isSample": false
-    },
     {
       "id": "SH-282652",
       "title": "2024년 2차 행복주택 입주자 모집공고 (2024.12.27. 공고)",
@@ -31,24 +16,6 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=282652",
       "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
       "isSample": false
-    },
-    {
-      "id": "SH-282650",
-      "title": "2024년 2차 청년 매입임대주택 입주자모집공고(2024.12.26.)",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [
-        "청년"
-      ],
-      "start": "2025-01-20",
-      "end": "2025-01-22",
-      "eventKind": "application",
-      "dateSource": "서울주거포털 SH 상세 접수기간",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=282650",
-      "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-01-20~2025-01-22.",
-      "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=94&cp=9&supplyType=publicLease"
     },
     {
       "id": "SH-285742",
@@ -946,42 +913,6 @@
       "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2026-09-09~2026-09-11.",
       "isSample": false,
       "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=25&cp=3&supplyType=publicLease"
-    },
-    {
-      "applicationRounds": [],
-      "id": "APPLYHOME-잔여세대-2026910246-2026910246",
-      "title": "용인반도체클러스터 동일하이빌 파크밸리(D1-1블록)",
-      "agency": "청약홈",
-      "region": "경기",
-      "type": "민간분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-21",
-      "end": "2026-09-21",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://용인동일하이빌파크밸리.com",
-      "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-09-16. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
-    },
-    {
-      "applicationRounds": [],
-      "id": "APPLYHOME-잔여세대-2026910241-2026910241",
-      "title": "두산위브더제니스 부천",
-      "agency": "청약홈",
-      "region": "경기",
-      "type": "민간분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-09-21",
-      "end": "2026-09-21",
-      "eventKind": "application",
-      "dateSource": "청약홈 API 접수기간",
-      "detailUrl": "https://두산위브더제니스부천.com",
-      "memo": "청약홈 API · 잔여세대 · 모집공고일 2026-09-16. 대상별 공급자격은 반드시 원문 확인.",
-      "isSample": false
     },
     {
       "applicationRounds": [],
@@ -4789,23 +4720,6 @@
       "isSample": false
     },
     {
-      "id": "LH-db6381abb83c5b6d47",
-      "title": "[정정공고]의정부법조타운 S3블록 공공분양주택 입주자모집공고",
-      "agency": "LH",
-      "region": "경기",
-      "type": "공공분양",
-      "targets": [
-        "일반공급"
-      ],
-      "start": "2026-12-14",
-      "end": "2026-12-14",
-      "eventKind": "publication",
-      "dateSource": "LH announcement date",
-      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
-      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
-      "isSample": false
-    },
-    {
       "id": "LH-a8f7e1344de9eb4ae7",
       "title": "[정정공고]의정부법조타운 S1블록 공공분양주택 입주자모집공고",
       "agency": "LH",
@@ -4819,6 +4733,23 @@
       "eventKind": "publication",
       "dateSource": "LH announcement date",
       "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+      "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
+      "isSample": false
+    },
+    {
+      "id": "LH-db6381abb83c5b6d47",
+      "title": "[정정공고]의정부법조타운 S3블록 공공분양주택 입주자모집공고",
+      "agency": "LH",
+      "region": "경기",
+      "type": "공공분양",
+      "targets": [
+        "일반공급"
+      ],
+      "start": "2026-12-14",
+      "end": "2026-12-14",
+      "eventKind": "publication",
+      "dateSource": "LH announcement date",
+      "detailUrl": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
       "memo": "LH 공식 공고 게시일입니다. 청약 접수 시작·마감일이 아닙니다. 접수 일정과 신청자격은 반드시 공식 공고문에서 확인하세요. 세부유형: 분양주택",
       "isSample": false
     },

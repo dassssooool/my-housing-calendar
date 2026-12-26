@@ -1175,39 +1175,6 @@
       "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=282652",
       "memo": "세부유형: 행복주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
       "isSample": false
-    },
-    {
-      "id": "SH-282650",
-      "title": "2024년 2차 청년 매입임대주택 입주자모집공고(2024.12.26.)",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [
-        "청년"
-      ],
-      "start": "2025-01-20",
-      "end": "2025-01-22",
-      "eventKind": "application",
-      "dateSource": "서울주거포털 SH 상세 접수기간",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=282650",
-      "memo": "세부유형: 도시형생활주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요. 접수기간: 2025-01-20~2025-01-22.",
-      "isSample": false,
-      "sourceUrl": "https://housing.seoul.go.kr/site/main/sh/publicLease/view?seq=94&cp=9&supplyType=publicLease"
-    },
-    {
-      "id": "SH-282546",
-      "title": "제46차 장기전세주택 입주자 모집공고 (2024.12.26. 공고)",
-      "agency": "SH",
-      "region": "서울",
-      "type": "공공임대",
-      "targets": [],
-      "start": "2024-12-26",
-      "end": "2024-12-26",
-      "eventKind": "publication",
-      "dateSource": "서울주거포털 공고게시일",
-      "detailUrl": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=282546",
-      "memo": "세부유형: 장기전세주택. 접수 일정과 대상은 SH 공식 공고문에서 확인하세요.",
-      "isSample": false
     }
   ]
 }
